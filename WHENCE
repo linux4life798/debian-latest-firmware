@@ -302,8 +302,8 @@ Driver: ar9170 - Atheros 802.11n "otus" USB
 File: ar9170-1.fw
 File: ar9170-2.fw
 
-Licence: Redistributable. See LICENCE.atheros_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.atheros_firmware
+Licence: Redistributable. See LICENCE.atheros-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.atheros-firmware
 
 --------------------------------------------------------------------------
 
@@ -317,8 +317,8 @@ Version: 1.3.1
 File: htc_7010.fw
 Version: 1.3.1
 
-Licence: Redistributable. See LICENCE.atheros_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.atheros_firmware
+Licence: Redistributable. See LICENCE.atheros-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.atheros-firmware
 
 File: ath9k_htc/htc_7010-1.4.0.fw
 Version: 1.4.0
@@ -408,8 +408,8 @@ Link: cxgb4/t4-config.txt -> configs/t4-config-default.txt
 Link: cxgb4/t5-config.txt -> configs/t5-config-default.txt
 Link: cxgb4/t6-config.txt -> configs/t6-config-default.txt
 
-Licence: Redistributable. See LICENCE.chelsio_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.chelsio_firmware
+Licence: Redistributable. See LICENCE.chelsio-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.chelsio-firmware
 
 --------------------------------------------------------------------------
 
@@ -675,73 +675,21 @@ File: intel/iwlwifi/iwlwifi-3168-29.ucode
 Link: iwlwifi-3168-29.ucode -> intel/iwlwifi/iwlwifi-3168-29.ucode
 Version: 29.0bd893f3.0
 
-File: intel/iwlwifi/iwlwifi-8000C-34.ucode
-Link: iwlwifi-8000C-34.ucode -> intel/iwlwifi/iwlwifi-8000C-34.ucode
-Version: 34.610288.0
-
 File: intel/iwlwifi/iwlwifi-8000C-36.ucode
 Link: iwlwifi-8000C-36.ucode -> intel/iwlwifi/iwlwifi-8000C-36.ucode
 Version: 36.c8e8e144.0
-
-File: intel/iwlwifi/iwlwifi-8265-34.ucode
-Link: iwlwifi-8265-34.ucode -> intel/iwlwifi/iwlwifi-8265-34.ucode
-Version: 34.610288.0
 
 File: intel/iwlwifi/iwlwifi-8265-36.ucode
 Link: iwlwifi-8265-36.ucode -> intel/iwlwifi/iwlwifi-8265-36.ucode
 Version: 36.c8e8e144.0
 
-File: intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-34.ucode
-Link: iwlwifi-9000-pu-b0-jf-b0-34.ucode -> intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-34.ucode
-Version: 34.ba501b11.0
-
-File: intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-38.ucode
-Link: iwlwifi-9000-pu-b0-jf-b0-38.ucode -> intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-38.ucode
-Version: 38.755cfdd8.0
-
 File: intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-46.ucode
 Link: iwlwifi-9000-pu-b0-jf-b0-46.ucode -> intel/iwlwifi/iwlwifi-9000-pu-b0-jf-b0-46.ucode
 Version: 46.7e3e4b69.0
 
-File: intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-34.ucode
-Link: iwlwifi-9260-th-b0-jf-b0-34.ucode -> intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-34.ucode
-Version: 34.ba501b11.0
-
-File: intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-38.ucode
-Link: iwlwifi-9260-th-b0-jf-b0-38.ucode -> intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-38.ucode
-Version: 38.755cfdd8.0
-
 File: intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-46.ucode
 Link: iwlwifi-9260-th-b0-jf-b0-46.ucode -> intel/iwlwifi/iwlwifi-9260-th-b0-jf-b0-46.ucode
 Version: 46.7e3e4b69.0
-
-File: intel/iwlwifi/iwlwifi-cc-a0-50.ucode
-Link: iwlwifi-cc-a0-50.ucode -> intel/iwlwifi/iwlwifi-cc-a0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-50.ucode
-Link: iwlwifi-Qu-b0-hr-b0-50.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-50.ucode
-Link: iwlwifi-Qu-b0-jf-b0-50.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-50.ucode
-Link: iwlwifi-Qu-c0-hr-b0-50.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-50.ucode
-Link: iwlwifi-Qu-c0-jf-b0-50.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-50.ucode
-Link: iwlwifi-QuZ-a0-hr-b0-50.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-50.ucode
-Version: 50.3e391d3e.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-50.ucode
-Link: iwlwifi-QuZ-a0-jf-b0-50.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-50.ucode
-Version: 50.3e391d3e.0
 
 File: intel/iwlwifi/iwlwifi-cc-a0-59.ucode
 Link: iwlwifi-cc-a0-59.ucode -> intel/iwlwifi/iwlwifi-cc-a0-59.ucode
@@ -861,102 +809,6 @@ File: intel/iwlwifi/iwlwifi-so-a0-jf-b0-72.ucode
 Link: iwlwifi-so-a0-jf-b0-72.ucode -> intel/iwlwifi/iwlwifi-so-a0-jf-b0-72.ucode
 Version: 72.daa05125.0
 
-File: intel/iwlwifi/iwlwifi-cc-a0-73.ucode
-Link: iwlwifi-cc-a0-73.ucode -> intel/iwlwifi/iwlwifi-cc-a0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-73.ucode
-Link: iwlwifi-Qu-b0-hr-b0-73.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-73.ucode
-Link: iwlwifi-Qu-b0-jf-b0-73.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-73.ucode
-Link: iwlwifi-Qu-c0-hr-b0-73.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-73.ucode
-Link: iwlwifi-Qu-c0-jf-b0-73.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-73.ucode
-Link: iwlwifi-QuZ-a0-hr-b0-73.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-73.ucode
-Link: iwlwifi-QuZ-a0-jf-b0-73.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-73.ucode
-Link: iwlwifi-ty-a0-gf-a0-73.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-73.ucode
-Link: iwlwifi-so-a0-gf4-a0-73.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-73.ucode
-Link: iwlwifi-so-a0-gf-a0-73.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-73.ucode
-Link: iwlwifi-so-a0-hr-b0-73.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-jf-b0-73.ucode
-Link: iwlwifi-so-a0-jf-b0-73.ucode -> intel/iwlwifi/iwlwifi-so-a0-jf-b0-73.ucode
-Version: 73.35c0a2c6.0
-
-File: intel/iwlwifi/iwlwifi-cc-a0-74.ucode
-Link: iwlwifi-cc-a0-74.ucode -> intel/iwlwifi/iwlwifi-cc-a0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-74.ucode
-Link: iwlwifi-Qu-b0-hr-b0-74.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-hr-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-74.ucode
-Link: iwlwifi-Qu-b0-jf-b0-74.ucode -> intel/iwlwifi/iwlwifi-Qu-b0-jf-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-74.ucode
-Link: iwlwifi-Qu-c0-hr-b0-74.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-hr-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-74.ucode
-Link: iwlwifi-Qu-c0-jf-b0-74.ucode -> intel/iwlwifi/iwlwifi-Qu-c0-jf-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-74.ucode
-Link: iwlwifi-QuZ-a0-hr-b0-74.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-74.ucode
-Link: iwlwifi-QuZ-a0-jf-b0-74.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-74.ucode
-Link: iwlwifi-ty-a0-gf-a0-74.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-74.ucode
-Version: 74.fe17486e.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-74.ucode
-Link: iwlwifi-so-a0-gf4-a0-74.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-74.ucode
-Version: 74.fe17486e.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-74.ucode
-Link: iwlwifi-so-a0-gf-a0-74.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-74.ucode
-Version: 74.fe17486e.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-74.ucode
-Link: iwlwifi-so-a0-hr-b0-74.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-74.ucode
-Version: 74.a5e9588b.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-jf-b0-74.ucode
-Link: iwlwifi-so-a0-jf-b0-74.ucode -> intel/iwlwifi/iwlwifi-so-a0-jf-b0-74.ucode
-Version: 74.a5e9588b.0
-
 File: intel/iwlwifi/iwlwifi-cc-a0-77.ucode
 Link: iwlwifi-cc-a0-77.ucode -> intel/iwlwifi/iwlwifi-cc-a0-77.ucode
 Version: 74.3cda2a2c.0
@@ -985,129 +837,37 @@ File: intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-77.ucode
 Link: iwlwifi-QuZ-a0-jf-b0-77.ucode -> intel/iwlwifi/iwlwifi-QuZ-a0-jf-b0-77.ucode
 Version: 74.3cda2a2c.0
 
-File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-77.ucode
-Link: iwlwifi-ty-a0-gf-a0-77.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-77.ucode
-Version: 74.f92b5fed.0
-
-File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-78.ucode
-Link: iwlwifi-ty-a0-gf-a0-78.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-78.ucode
-Version: 75.3bfdc55f.0
-
-File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-79.ucode
-Link: iwlwifi-ty-a0-gf-a0-79.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-79.ucode
-Version: 76.27f1c37b.0
-
-File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-81.ucode
-Link: iwlwifi-ty-a0-gf-a0-81.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-81.ucode
-Version: 78.31fc9ae6.0
-
 File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-83.ucode
 Link: iwlwifi-ty-a0-gf-a0-83.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-83.ucode
 Version: 80.e8f84e98.0
 
-File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-84.ucode
-Link: iwlwifi-ty-a0-gf-a0-84.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-84.ucode
-Version: 81.8e5c544c.0
-
-File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-86.ucode
-Link: iwlwifi-ty-a0-gf-a0-86.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-86.ucode
-Version: 83.fb5c9aeb.0
-
 File: intel/iwlwifi/iwlwifi-ty-a0-gf-a0-89.ucode
 Link: iwlwifi-ty-a0-gf-a0-89.ucode -> intel/iwlwifi/iwlwifi-ty-a0-gf-a0-89.ucode
-Version: 86.a67023b2.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-77.ucode
-Link: iwlwifi-so-a0-gf4-a0-77.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-77.ucode
-Version: 74.f92b5fed.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-78.ucode
-Link: iwlwifi-so-a0-gf4-a0-78.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-78.ucode
-Version: 75.3bfdc55f.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-79.ucode
-Link: iwlwifi-so-a0-gf4-a0-79.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-79.ucode
-Version: 76.27f1c37b.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-81.ucode
-Link: iwlwifi-so-a0-gf4-a0-81.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-81.ucode
-Version: 78.31fc9ae6.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-83.ucode
 Link: iwlwifi-so-a0-gf4-a0-83.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-83.ucode
 Version: 80.e8f84e98.0
 
-File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-84.ucode
-Link: iwlwifi-so-a0-gf4-a0-84.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-84.ucode
-Version: 81.8e5c544c.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-86.ucode
-Link: iwlwifi-so-a0-gf4-a0-86.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-86.ucode
-Version: 83.fb5c9aeb.0
-
 File: intel/iwlwifi/iwlwifi-so-a0-gf4-a0-89.ucode
 Link: iwlwifi-so-a0-gf4-a0-89.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf4-a0-89.ucode
-Version: 86.a67023b2.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-77.ucode
-Link: iwlwifi-so-a0-gf-a0-77.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-77.ucode
-Version: 74.f92b5fed.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-78.ucode
-Link: iwlwifi-so-a0-gf-a0-78.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-78.ucode
-Version: 74.3bfdc55f.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-79.ucode
-Link: iwlwifi-so-a0-gf-a0-79.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-79.ucode
-Version: 75.27f1c37b.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-81.ucode
-Link: iwlwifi-so-a0-gf-a0-81.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-81.ucode
-Version: 78.31fc9ae6.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-83.ucode
 Link: iwlwifi-so-a0-gf-a0-83.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-83.ucode
 Version: 80.e8f84e98.0
 
-File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-84.ucode
-Link: iwlwifi-so-a0-gf-a0-84.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-84.ucode
-Version: 81.8e5c544c.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-86.ucode
-Link: iwlwifi-so-a0-gf-a0-86.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-86.ucode
-Version: 83.fb5c9aeb.0
-
 File: intel/iwlwifi/iwlwifi-so-a0-gf-a0-89.ucode
 Link: iwlwifi-so-a0-gf-a0-89.ucode -> intel/iwlwifi/iwlwifi-so-a0-gf-a0-89.ucode
-Version: 86.a67023b2.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-77.ucode
-Link: iwlwifi-so-a0-hr-b0-77.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-77.ucode
-Version: 74.f92b5fed.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-79.ucode
-Link: iwlwifi-so-a0-hr-b0-79.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-79.ucode
-Version: 75.27f1c37b.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-81.ucode
-Link: iwlwifi-so-a0-hr-b0-81.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-81.ucode
-Version: 78.31fc9ae6.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-83.ucode
 Link: iwlwifi-so-a0-hr-b0-83.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-83.ucode
 Version: 80.e8f84e98.0
 
-File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-84.ucode
-Link: iwlwifi-so-a0-hr-b0-84.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-84.ucode
-Version: 81.8e5c544c.0
-
-File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-86.ucode
-Link: iwlwifi-so-a0-hr-b0-86.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-86.ucode
-Version: 83.fb5c9aeb.0
-
 File: intel/iwlwifi/iwlwifi-so-a0-hr-b0-89.ucode
 Link: iwlwifi-so-a0-hr-b0-89.ucode -> intel/iwlwifi/iwlwifi-so-a0-hr-b0-89.ucode
-Version: 86.a67023b2.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-so-a0-jf-b0-77.ucode
 Link: iwlwifi-so-a0-jf-b0-77.ucode -> intel/iwlwifi/iwlwifi-so-a0-jf-b0-77.ucode
@@ -1120,17 +880,9 @@ File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0-93.ucode
 Link: iwlwifi-bz-b0-hr-b0-93.ucode -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0-93.ucode
 Version: 90.26a2cb89.0
 
-File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0-96.ucode
-Link: iwlwifi-bz-b0-hr-b0-96.ucode -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0-96.ucode
-Version: 93.44729d4e.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0-98.ucode
-Link: iwlwifi-bz-b0-hr-b0-98.ucode -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0-98.ucode
-Version: 95.d661c37c.0
-
 File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0-100.ucode
 Link: iwlwifi-bz-b0-hr-b0-100.ucode -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0-100.ucode
-Version: 97.25f6c331.0
+Version: 97.9fcd696f.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-hr-b0.pnvm
 Link: iwlwifi-bz-b0-hr-b0.pnvm -> intel/iwlwifi/iwlwifi-bz-b0-hr-b0.pnvm
@@ -1139,25 +891,9 @@ File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-92.ucode
 Link: iwlwifi-bz-b0-gf-a0-92.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-92.ucode
 Version: 89.7541f516.0
 
-File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-94.ucode
-Link: iwlwifi-bz-b0-gf-a0-94.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-94.ucode
-Version: 91.62990553.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-96.ucode
-Link: iwlwifi-bz-b0-gf-a0-96.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-96.ucode
-Version: 93.44729d4e.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-97.ucode
-Link: iwlwifi-bz-b0-gf-a0-97.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-97.ucode
-Version: 94.8049d69b.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-98.ucode
-Link: iwlwifi-bz-b0-gf-a0-98.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-98.ucode
-Version: 95.d661c37c.0
-
 File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0-100.ucode
 Link: iwlwifi-bz-b0-gf-a0-100.ucode -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0-100.ucode
-Version: 97.25f6c331.0
+Version: 97.9fcd696f.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-gf-a0.pnvm
 Link: iwlwifi-bz-b0-gf-a0.pnvm -> intel/iwlwifi/iwlwifi-bz-b0-gf-a0.pnvm
@@ -1166,120 +902,36 @@ File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-83.ucode
 Link: iwlwifi-gl-c0-fm-c0-83.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-83.ucode
 Version: 80.ec13314b.0
 
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-86.ucode
-Link: iwlwifi-gl-c0-fm-c0-86.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-86.ucode
-Version: 83.fb5c9aeb.0
-
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-90.ucode
-Link: iwlwifi-gl-c0-fm-c0-90.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-90.ucode
-Version: 87.38c93dbc.0
-
 File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-92.ucode
 Link: iwlwifi-gl-c0-fm-c0-92.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-92.ucode
 Version: 89.67ce4588.0
-
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-94.ucode
-Link: iwlwifi-gl-c0-fm-c0-94.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-94.ucode
-Version: 91.62990553.0
-
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-96.ucode
-Link: iwlwifi-gl-c0-fm-c0-96.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-96.ucode
-Version: 93.44729d4e.0
-
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-97.ucode
-Link: iwlwifi-gl-c0-fm-c0-97.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-97.ucode
-Version: 94.8049d69b.0
-
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-98.ucode
-Link: iwlwifi-gl-c0-fm-c0-98.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-98.ucode
-Version: 95.d661c37c.0
-
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-100.ucode
-Link: iwlwifi-gl-c0-fm-c0-100.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-100.ucode
-Version: 97.3f3ef548.0
 
 File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-101.ucode
 Link: iwlwifi-gl-c0-fm-c0-101.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-101.ucode
 Version: 98.6ef20b19.0
 
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c103.ucode
-Link: iwlwifi-gl-c0-fm-c0-c103.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c103.ucode
-Version: 103.1a5cc88d.0
-
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c106.ucode
-Link: iwlwifi-gl-c0-fm-c0-c106.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c106.ucode
-Version: 106.c88d33af.0
-
 File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c107.ucode
 Link: iwlwifi-gl-c0-fm-c0-c107.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c107.ucode
 Version: 107.1b444747.0
 
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c108.ucode
-Link: iwlwifi-gl-c0-fm-c0-c108.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c108.ucode
-Version: 108.45105872.0
-
 File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c109.ucode
 Link: iwlwifi-gl-c0-fm-c0-c109.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c109.ucode
-Version: 109.b165461c.0
+Version: 109.f89d7b0b.0
 
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c101.ucode
-Link: iwlwifi-gl-c0-fm-c0-c101.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c101.ucode
-Version: 101.6e695a70.0
-
-File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c102.ucode
-Link: iwlwifi-gl-c0-fm-c0-c102.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c102.ucode
-Version: 102.07fca168.0
+File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c110.ucode
+Link: iwlwifi-gl-c0-fm-c0-c110.ucode -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c110.ucode
+Version: 110.46551b69.0
 
 File: intel/iwlwifi/iwlwifi-gl-c0-fm-c0.pnvm
 Link: iwlwifi-gl-c0-fm-c0.pnvm -> intel/iwlwifi/iwlwifi-gl-c0-fm-c0.pnvm
-
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-92.ucode
-Link: iwlwifi-bz-b0-fm-c0-92.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-92.ucode
-Version: 89.67ce4588.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-93.ucode
 Link: iwlwifi-bz-b0-fm-c0-93.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-93.ucode
 Version: 90.26a2cb89.0
 
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-94.ucode
-Link: iwlwifi-bz-b0-fm-c0-94.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-94.ucode
-Version: 91.62990553.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-96.ucode
-Link: iwlwifi-bz-b0-fm-c0-96.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-96.ucode
-Version: 93.44729d4e.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-97.ucode
-Link: iwlwifi-bz-b0-fm-c0-97.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-97.ucode
-Version: 94.8049d69b.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-98.ucode
-Link: iwlwifi-bz-b0-fm-c0-98.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-98.ucode
-Version: 95.d661c37c.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-100.ucode
-Link: iwlwifi-bz-b0-fm-c0-100.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-100.ucode
-Version: 97.3f3ef548.0
-
 File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-101.ucode
 Link: iwlwifi-bz-b0-fm-c0-101.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-101.ucode
 Version: 98.6ef20b19.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c101.ucode
-Link: iwlwifi-bz-b0-fm-c0-c101.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c101.ucode
-Version: 101.6e695a70.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c102.ucode
-Link: iwlwifi-bz-b0-fm-c0-c102.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c102.ucode
-Version: 102.07fca168.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c103.ucode
-Link: iwlwifi-bz-b0-fm-c0-c103.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c103.ucode
-Version: 103.1a5cc88d.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c106.ucode
-Link: iwlwifi-bz-b0-fm-c0-c106.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c106.ucode
-Version: 106.c88d33af.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c107.ucode
 Link: iwlwifi-bz-b0-fm-c0-c107.ucode -> intel/iwlwifi/iwlwifi-bz-b0-fm-c0-c107.ucode
@@ -1292,13 +944,9 @@ File: intel/iwlwifi/iwlwifi-ma-b0-gf-a0-83.ucode
 Link: iwlwifi-ma-b0-gf-a0-83.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf-a0-83.ucode
 Version: 80.d24e06ed.0
 
-File: intel/iwlwifi/iwlwifi-ma-b0-gf-a0-86.ucode
-Link: iwlwifi-ma-b0-gf-a0-86.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf-a0-86.ucode
-Version: 83.fb5c9aeb.0
-
 File: intel/iwlwifi/iwlwifi-ma-b0-gf-a0-89.ucode
 Link: iwlwifi-ma-b0-gf-a0-89.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf-a0-89.ucode
-Version: 86.a67023b2.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-ma-b0-gf-a0.pnvm
 Link: iwlwifi-ma-b0-gf-a0.pnvm -> intel/iwlwifi/iwlwifi-ma-b0-gf-a0.pnvm
@@ -1307,13 +955,9 @@ File: intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-83.ucode
 Link: iwlwifi-ma-b0-gf4-a0-83.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-83.ucode
 Version: 80.d24e06ed.0
 
-File: intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-86.ucode
-Link: iwlwifi-ma-b0-gf4-a0-86.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-86.ucode
-Version: 83.fb5c9aeb.0
-
 File: intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-89.ucode
 Link: iwlwifi-ma-b0-gf4-a0-89.ucode -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0-89.ucode
-Version: 86.a67023b2.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-ma-b0-gf4-a0.pnvm
 Link: iwlwifi-ma-b0-gf4-a0.pnvm -> intel/iwlwifi/iwlwifi-ma-b0-gf4-a0.pnvm
@@ -1322,89 +966,41 @@ File: intel/iwlwifi/iwlwifi-ma-b0-hr-b0-83.ucode
 Link: iwlwifi-ma-b0-hr-b0-83.ucode -> intel/iwlwifi/iwlwifi-ma-b0-hr-b0-83.ucode
 Version: 80.d24e06ed.0
 
-File: intel/iwlwifi/iwlwifi-ma-b0-hr-b0-86.ucode
-Link: iwlwifi-ma-b0-hr-b0-86.ucode -> intel/iwlwifi/iwlwifi-ma-b0-hr-b0-86.ucode
-Version: 83.fb5c9aeb.0
-
 File: intel/iwlwifi/iwlwifi-ma-b0-hr-b0-89.ucode
 Link: iwlwifi-ma-b0-hr-b0-89.ucode -> intel/iwlwifi/iwlwifi-ma-b0-hr-b0-89.ucode
-Version: 86.a67023b2.0
+Version: 86.5afa0ea1.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-101.ucode
 Link: iwlwifi-sc-a0-wh-b0-101.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-101.ucode
 Version: 98.80584591.0
 
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c103.ucode
-Link: iwlwifi-sc-a0-wh-b0-c103.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c103.ucode
-Version: 103.1a5cc88d.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c106.ucode
-Link: iwlwifi-sc-a0-wh-b0-c106.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c106.ucode
-Version: 106.c88d33af.0
-
 File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c107.ucode
 Link: iwlwifi-sc-a0-wh-b0-c107.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c107.ucode
 Version: 107.1b444747.0
 
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c108.ucode
-Link: iwlwifi-sc-a0-wh-b0-c108.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c108.ucode
-Version: 108.45105872.0
-
 File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c109.ucode
 Link: iwlwifi-sc-a0-wh-b0-c109.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c109.ucode
-Version: 109.b165461c.0
+Version: 109.f89d7b0b.0
 
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c101.ucode
-Link: iwlwifi-sc-a0-wh-b0-c101.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c101.ucode
-Version: 101.6e695a70.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c102.ucode
-Link: iwlwifi-sc-a0-wh-b0-c102.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c102.ucode
-Version: 102.651bbed6.0
+File: intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c110.ucode
+Link: iwlwifi-sc-a0-wh-b0-c110.ucode -> intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c110.ucode
+Version: 110.46551b69.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-gf-a0-100.ucode
 Link: iwlwifi-sc-a0-gf-a0-100.ucode -> intel/iwlwifi/iwlwifi-sc-a0-gf-a0-100.ucode
-Version: 97.25f6c331.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c101.ucode
-Link: iwlwifi-sc-a0-fm-c0-c101.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c101.ucode
-Version: 101.6e695a70.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c102.ucode
-Link: iwlwifi-sc-a0-fm-c0-c102.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c102.ucode
-Version: 102.07fca168.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c103.ucode
-Link: iwlwifi-sc-a0-fm-c0-c103.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c103.ucode
-Version: 103.1a5cc88d.0
-
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c106.ucode
-Link: iwlwifi-sc-a0-fm-c0-c106.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c106.ucode
-Version: 106.c88d33af.0
+Version: 97.9fcd696f.0
 
 File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c107.ucode
 Link: iwlwifi-sc-a0-fm-c0-c107.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c107.ucode
 Version: 107.1b444747.0
 
-File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c108.ucode
-Link: iwlwifi-sc-a0-fm-c0-c108.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c108.ucode
-Version: 108.45105872.0
-
 File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c109.ucode
 Link: iwlwifi-sc-a0-fm-c0-c109.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c109.ucode
 Version: 109.b165461c.0
 
-File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c102.ucode
-Link: iwlwifi-bz-b0-wh-b0-c102.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c102.ucode
-Version: 102.07fca168.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c103.ucode
-Link: iwlwifi-bz-b0-wh-b0-c103.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c103.ucode
-Version: 103.1a5cc88d.0
-
-File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c106.ucode
-Link: iwlwifi-bz-b0-wh-b0-c106.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c106.ucode
-Version: 106.c88d33af.0
+File: intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c110.ucode
+Link: iwlwifi-sc-a0-fm-c0-c110.ucode -> intel/iwlwifi/iwlwifi-sc-a0-fm-c0-c110.ucode
+Version: 110.46551b69.0
 
 File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c107.ucode
 Link: iwlwifi-bz-b0-wh-b0-c107.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c107.ucode
@@ -1414,24 +1010,24 @@ File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c107.ucode
 Link: iwlwifi-sc2-a0-wh-b0-c107.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c107.ucode
 Version: 107.b9e887a2.0
 
-File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c108.ucode
-Link: iwlwifi-bz-b0-wh-b0-c108.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c108.ucode
-Version: 108.45105872.0
-
 File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c109.ucode
 Link: iwlwifi-bz-b0-wh-b0-c109.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c109.ucode
-Version: 109.b165461c.0
+Version: 109.f89d7b0b.0
 
-File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c108.ucode
-Link: iwlwifi-sc2-a0-wh-b0-c108.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c108.ucode
-Version: 108.45105872.0
+File: intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c110.ucode
+Link: iwlwifi-bz-b0-wh-b0-c110.ucode -> intel/iwlwifi/iwlwifi-bz-b0-wh-b0-c110.ucode
+Version: 110.46551b69.0
 
 File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c109.ucode
 Link: iwlwifi-sc2-a0-wh-b0-c109.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c109.ucode
 Version: 109.b165461c.0
 
-Licence: Redistributable. See LICENCE.iwlwifi_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.iwlwifi_firmware
+File: intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c110.ucode
+Link: iwlwifi-sc2-a0-wh-b0-c110.ucode -> intel/iwlwifi/iwlwifi-sc2-a0-wh-b0-c110.ucode
+Version: 110.46551b69.0
+
+Licence: Redistributable. See LICENCE.iwlwifi-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.iwlwifi-firmware
 
 Also available from http://wireless.kernel.org/en/users/Drivers/iwlwifi#Firmware
 
@@ -1458,8 +1054,8 @@ md5sum: 59abc311fce49c5a180b5a8a3917912d
 Link: intel/ipu3-fw.bin -> ipu/irci_irci_ecr-master_20161208_0213_20170112_1500.bin
 Link: intel/irci_irci_ecr-master_20161208_0213_20170112_1500.bin -> ipu/irci_irci_ecr-master_20161208_0213_20170112_1500.bin
 
-Licence: Redistributable. See LICENSE.ipu3_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENSE.ipu3_firmware
+Licence: Redistributable. See LICENSE.ipu3-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENSE.ipu3-firmware
 
 --------------------------------------------------------------------------
 
@@ -1494,13 +1090,13 @@ Driver: mei-vsc-hw - Intel Visual Sensing Controller
 
 File: intel/vsc/ivsc_fw.bin
 File: intel/vsc/ivsc_pkg_hi556_0.bin
+Link: intel/vsc/ivsc_pkg_int3537_0.bin -> ivsc_pkg_hi556_0.bin
 File: intel/vsc/ivsc_pkg_himx11b1_0.bin
 File: intel/vsc/ivsc_pkg_himx2170_0.bin
 File: intel/vsc/ivsc_pkg_himx2172_0.bin
-File: intel/vsc/ivsc_pkg_int3537_0.bin
 File: intel/vsc/ivsc_pkg_ovti01a0_0.bin
-File: intel/vsc/ivsc_pkg_ovti01af_0.bin
-File: intel/vsc/ivsc_pkg_ovti01as_0.bin
+Link: intel/vsc/ivsc_pkg_ovti01af_0.bin -> ivsc_pkg_ovti01a0_0.bin
+Link: intel/vsc/ivsc_pkg_ovti01as_0.bin -> ivsc_pkg_ovti01a0_0.bin
 File: intel/vsc/ivsc_pkg_ovti02c1_0.bin
 File: intel/vsc/ivsc_pkg_ovti02e1_0.bin
 File: intel/vsc/ivsc_pkg_ovti2740_0.bin
@@ -1508,19 +1104,19 @@ File: intel/vsc/ivsc_pkg_ovti5678_0.bin
 File: intel/vsc/ivsc_pkg_ovti9734_0.bin
 File: intel/vsc/ivsc_pkg_ovti9738_0.bin
 File: intel/vsc/ivsc_skucfg_hi556_0_1.bin
+Link: intel/vsc/ivsc_skucfg_int3537_0_1.bin -> ivsc_skucfg_hi556_0_1.bin
 File: intel/vsc/ivsc_skucfg_himx11b1_0_1.bin
 File: intel/vsc/ivsc_skucfg_himx2170_0_1.bin
 File: intel/vsc/ivsc_skucfg_himx2172_0_1.bin
-File: intel/vsc/ivsc_skucfg_int3537_0_1.bin
 File: intel/vsc/ivsc_skucfg_ovti01a0_0_1.bin
-File: intel/vsc/ivsc_skucfg_ovti01af_0_1.bin
-File: intel/vsc/ivsc_skucfg_ovti01as_0_1.bin
+Link: intel/vsc/ivsc_skucfg_ovti01af_0_1.bin -> ivsc_skucfg_ovti01a0_0_1.bin
+Link: intel/vsc/ivsc_skucfg_ovti01as_0_1.bin -> ivsc_skucfg_ovti01a0_0_1.bin
 File: intel/vsc/ivsc_skucfg_ovti02c1_0_1.bin
 File: intel/vsc/ivsc_skucfg_ovti02e1_0_1.bin
 File: intel/vsc/ivsc_skucfg_ovti2740_0_1.bin
+Link: intel/vsc/ivsc_skucfg_ovti9738_0_1.bin -> ivsc_skucfg_ovti2740_0_1.bin
 File: intel/vsc/ivsc_skucfg_ovti5678_0_1.bin
 File: intel/vsc/ivsc_skucfg_ovti9734_0_1.bin
-File: intel/vsc/ivsc_skucfg_ovti9738_0_1.bin
 
 Licence: Redistributable. See LICENSE.ivsc for details
 SPDX-License-Identifier: LicenseRef-LICENSE.ivsc
@@ -1777,8 +1373,8 @@ File: mediatek/mt7601u.bin
 Version: 34
 Link: mt7601u.bin -> mediatek/mt7601u.bin
 
-Licence: Redistributable. See LICENCE.ralink_a_mediatek_company_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.ralink_a_mediatek_company_firmware
+Licence: Redistributable. See LICENCE.ralink-a-mediatek-company-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.ralink-a-mediatek-company-firmware
 
 Downloaded from http://www.mediatek.com/en/downloads/
 
@@ -1887,8 +1483,8 @@ Version: 1.0
 
 Fix EEPROM radio table issue and change PID to 3005
 
-Licence: Redistributable. See LICENCE.atheros_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.atheros_firmware
+Licence: Redistributable. See LICENCE.atheros-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.atheros-firmware
 
 --------------------------------------------------------------------------
 
@@ -2249,6 +1845,7 @@ SPDX-License-Identifier: LicenseRef-LICENSE.airoha
 
 Driver: aw88399 - awinic SmartK AMP driver.
 
+File: awinic/aw88399_acf_17aa380a.bin
 File: awinic/aw88399_acf_17aa3906.bin
 File: awinic/aw88399_acf_17aa3907.bin
 File: awinic/aw88399_acf_17aa3927.bin
@@ -3028,6 +2625,24 @@ File: amdnpu/17f0_10/npu.sbin.1.1.2.64
 Link: amdnpu/17f0_10/npu_7.sbin -> npu.sbin.1.1.2.64
 File: amdnpu/17f0_11/npu.sbin.1.1.2.65
 Link: amdnpu/17f0_11/npu_7.sbin -> npu.sbin.1.1.2.65
+File: amdnpu/17f1_13/npu.rsa.sbin.2.24.2.238
+Link: amdnpu/17f1_13/npu.sbin -> npu.rsa.sbin.2.24.2.238
+File: amdnpu/17f1_13/npu.mbin.2.24.2.238
+Link: amdnpu/17f1_13/npu_l.sbin -> npu.mbin.2.24.2.238
+File: amdnpu/17f1_13/npu.sbin.2.24.2.238
+Link: amdnpu/17f1_13/npu_p.sbin -> npu.sbin.2.24.2.238
+File: amdnpu/17f1_13/cert.rsa.sbin.1.12.1.53
+Link: amdnpu/17f1_13/cert.sbin -> cert.rsa.sbin.1.12.1.53
+File: amdnpu/17f1_13/cert.lms.sbin.1.12.1.53
+Link: amdnpu/17f1_13/cert_l.sbin -> cert.lms.sbin.1.12.1.53
+File: amdnpu/17f1_13/cert.sbin.1.12.1.53
+Link: amdnpu/17f1_13/cert_p.sbin -> cert.sbin.1.12.1.53
+Link: amdnpu/17f1_15/npu.sbin -> ../17f1_13/npu.rsa.sbin.2.24.2.238
+Link: amdnpu/17f1_15/npu_l.sbin -> ../17f1_13/npu.mbin.2.24.2.238
+Link: amdnpu/17f1_15/npu_p.sbin -> ../17f1_13/npu.sbin.2.24.2.238
+Link: amdnpu/17f1_15/cert.sbin -> ../17f1_13/cert.rsa.sbin.1.12.1.53
+Link: amdnpu/17f1_15/cert_l.sbin -> ../17f1_13/cert.lms.sbin.1.12.1.53
+Link: amdnpu/17f1_15/cert_p.sbin -> ../17f1_13/cert.sbin.1.12.1.53
 
 Licence: Redistributable. See LICENSE.amdnpu for details.
 SPDX-License-Identifier: LicenseRef-LICENSE.amdnpu
@@ -3043,8 +2658,8 @@ Link: amdtee/amd_pmf_v3_1.bin -> f29bb3d9-bd66-5441-afb88acc2b2b60d6.bin
 File: amdtee/64ad1cf5-14ea-8947-b6ae89ec7a1b8b94.bin
 Link: amdtee/amd_pmf_v4.bin -> 64ad1cf5-14ea-8947-b6ae89ec7a1b8b94.bin
 
-Licence: Redistributable. See LICENSE.amd_pmf for details.
-SPDX-License-Identifier: LicenseRef-LICENSE.amd_pmf
+Licence: Redistributable. See LICENSE.amd-pmf for details.
+SPDX-License-Identifier: LicenseRef-LICENSE.amd-pmf
 
 --------------------------------------------------------------------------
 
@@ -3078,12 +2693,11 @@ Link: amd/sof-tplg/sof-acp7f-mic-l0-id4.tplg -> acp7f/v1.0/sof-acp7f-mic-l0-id4.
 File: amd/sof-tplg/acp7f/v1.0/sof-acp7f-mic-l1-id4.tplg
 Version: 1.0
 Link: amd/sof-tplg/sof-acp7f-mic-l1-id4.tplg -> acp7f/v1.0/sof-acp7f-mic-l1-id4.tplg
-File: amd/sof-tplg/acp7f/v1.0/sof-acp7f-rt722-l0.tplg
-Version: 1.0
-Link: amd/sof-tplg/sof-acp7f-rt722-l0.tplg -> acp7f/v1.0/sof-acp7f-rt722-l0.tplg
 File: amd/sof-tplg/acp7f/v1.0/sof-acp7f-rt721-l0.tplg
 Version: 1.0
 Link: amd/sof-tplg/sof-acp7f-rt721-l0.tplg -> acp7f/v1.0/sof-acp7f-rt721-l0.tplg
+Link: amd/sof-tplg/sof-acp7f-rt722-l0.tplg -> acp7f/v1.0/sof-acp7f-rt721-l0.tplg
+Link: amd/sof-tplg/sof-acp7f-rt766-l0.tplg -> acp7f/v1.0/sof-acp7f-rt721-l0.tplg
 File: amd/sof-tplg/acp7f/v1.0/sof-acp7f-cs42l45-l0u0-cs35l63x2-l1u13.tplg
 Version: 1.0
 Link: amd/sof-tplg/sof-acp7f-cs42l45-l0u0-cs35l63x2-l1u13.tplg -> acp7f/v1.0/sof-acp7f-cs42l45-l0u0-cs35l63x2-l1u13.tplg
@@ -3107,8 +2721,8 @@ Driver: ib_qib - QLogic Infiniband
 
 File: qlogic/sd7220.fw
 
-Licence: Redistributable. See LICENSE.ib_qib for details.
-SPDX-License-Identifier: LicenseRef-LICENSE.ib_qib
+Licence: Redistributable. See LICENSE.ib-qib for details.
+SPDX-License-Identifier: LicenseRef-LICENSE.ib-qib
 
 SPDX-License-Identifier: GPL-2.0-only OR Linux-OpenIB
 
@@ -3118,23 +2732,6 @@ Found in hex form in kernel source.
 
 Driver: qed - QLogic 4xxxx Ethernet Driver Core Module.
 
-File: qed/qed_init_values_zipped-8.4.2.0.bin
-File: qed/qed_init_values_zipped-8.7.3.0.bin
-File: qed/qed_init_values_zipped-8.10.5.0.bin
-File: qed/qed_init_values-8.10.9.0.bin
-File: qed/qed_init_values_zipped-8.10.10.0.bin
-File: qed/qed_init_values-8.14.6.0.bin
-File: qed/qed_init_values_zipped-8.15.3.0.bin
-File: qed/qed_init_values-8.18.9.0.bin
-File: qed/qed_init_values_zipped-8.20.0.0.bin
-File: qed/qed_init_values-8.20.0.0.bin
-File: qed/qed_init_values-8.30.12.0.bin
-File: qed/qed_init_values_zipped-8.33.1.0.bin
-File: qed/qed_init_values_zipped-8.33.11.0.bin
-File: qed/qed_init_values-8.33.12.0.bin
-File: qed/qed_init_values_zipped-8.37.2.0.bin
-File: qed/qed_init_values_zipped-8.37.7.0.bin
-File: qed/qed_init_values-8.37.7.0.bin
 File: qed/qed_init_values-8.40.33.0.bin
 File: qed/qed_init_values_zipped-8.42.2.0.bin
 File: qed/qed_init_values_zipped-8.59.1.0.bin
@@ -3173,8 +2770,8 @@ File: brcm/bcm43xx-0.fw
 File: brcm/bcm43xx_hdr-0.fw
 Version: 610.812
 
-Licence: Redistributable. See LICENCE.broadcom_bcm43xx for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.broadcom_bcm43xx
+Licence: Redistributable. See LICENCE.broadcom-bcm43xx for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.broadcom-bcm43xx
 
 --------------------------------------------------------------------------
 
@@ -3203,8 +2800,8 @@ File: brcm/brcmfmac4366b-pcie.bin
 File: brcm/brcmfmac4366c-pcie.bin
 File: brcm/brcmfmac4371-pcie.bin
 
-Licence: Redistributable. See LICENCE.broadcom_bcm43xx for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.broadcom_bcm43xx
+Licence: Redistributable. See LICENCE.broadcom-bcm43xx for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.broadcom-bcm43xx
 
 File: brcm/brcmfmac4373.bin
 File: cypress/cyfmac43012-sdio.bin
@@ -3517,8 +3114,8 @@ File: rtlwifi/rtl8712u.bin
 Info: From Vendor's rtl8712_8188_8191_8192SU_usb_linux_v7_0.20100831
       Reverted rtl8188C_8192C_8192D_usb_linux_v3.4.2_3727.20120404
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3529,8 +3126,8 @@ File: rtlwifi/rtl8192cfwU.bin
 File: rtlwifi/rtl8192cfwU_B.bin
 Info: From Vendor's realtek/rtlwifi_linux_mac80211_0019.0320.2014V628 driver
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3547,8 +3144,8 @@ Info: From Vendor's rtl8188C_8192C_usb_linux_v4.0.1_6911.20130308 driver
         - rtlwifi/rtl8192cufw_B.bin: Rtl8192CUFwUMCBCutImgArray
         - rtlwifi/rtl8192cufw_TMSC.bin: Rtl8192CUFwTSMCImgArray
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3557,8 +3154,8 @@ Driver: rtl8192se - Realtek 802.11n WLAN driver for RTL8192SE
 Info: updated from rtl_92ce_92se_92de_linux_mac80211_0004.0816.2011 driver version
 File: rtlwifi/rtl8192sefw.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3567,8 +3164,8 @@ Driver: rtl8192de - Realtek 802.11n WLAN driver for RTL8192DE
 Info: Updated from Realtek version rtl_92ce_92se_92de_8723ae_linux_mac80211_0007.0809.2012
 File: rtlwifi/rtl8192defw.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3578,8 +3175,8 @@ Info: Extracted from Realtek driver version v4.0.10_25039.20171107.
 File: rtlwifi/rtl8192dufw.bin
 Version: 39.0
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3589,8 +3186,8 @@ Info: Taken from Realtek version rtl_92ce_92se_92de_8723ae_linux_mac80211_0007.0
 File: rtlwifi/rtl8723fw.bin
 File: rtlwifi/rtl8723fw_B.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3601,8 +3198,8 @@ File: rtlwifi/rtl8723befw.bin
 Info: Update to version 36 - Sent by Realtek
 File: rtlwifi/rtl8723befw_36.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3611,8 +3208,8 @@ Driver: rtl8723de - Realtek 802.11ac WLAN driver for RTL8723DE
 Info: Supplied by Vendor at https://github.com/pkshih/rtlwifi_rtl8723de
 File: rtlwifi/rtl8723defw.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3621,8 +3218,8 @@ Driver: rtl8188ee - Realtek 802.11n WLAN driver for RTL8188EE
 Info: Taken from Realtek version rtl_92ce_92se_92de_8723ae_88ee_linux_mac80211_0010.0109.2013
 File: rtlwifi/rtl8188efw.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3632,8 +3229,8 @@ Info: From Vendor's realtek/rtlwifi_linux_mac80211_0019.0320.2014V628 driver
 File: rtlwifi/rtl8812aefw.bin
 File: rtlwifi/rtl8812aefw_wowlan.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3645,8 +3242,8 @@ File: rtlwifi/rtl8821aefw_wowlan.bin
 Info: Update to version 29 - Sent by Realtek
 File: rtlwifi/rtl8821aefw_29.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3655,8 +3252,8 @@ Driver: rtl8822be - Realtek 802.11n WLAN driver for RTL8822BE
 Info: Sent to Larry Finger by Realtek engineer Ping-Ke Shih <pkshih@realtek.com>
 File: rtlwifi/rtl8822befw.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3675,9 +3272,10 @@ File: rtw88/rtw8703b_fw.bin
 File: rtw88/rtw8703b_wow_fw.bin
 File: rtw88/rtw8812a_fw.bin
 File: rtw88/rtw8814a_fw.bin
+Link: rtw88/rtw8189e_fw.bin -> ../rtlwifi/rtl8188eufw.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 Info:
     These firmware should be put under /lib/firmware/rtw88/
@@ -3715,8 +3313,8 @@ File: rtw89/rtw8922ds_fw.bin
 File: rtw89/rtw8922ds_fw-1.bin
 File: rtw89/board_elm.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
    These firmware support 802.11ax chips including RTL8851B, RTL8852A,
    RTL8852B, RTL8852BT and RTL8852C and 802.11be chip including RTL8922A.
@@ -3732,8 +3330,8 @@ Info: Initial version taken from Realtek version
       Same firmware rtl8192eu_nic.bin so just link them
 Link: rtlwifi/rtl8192eefw.bin -> rtl8192eu_nic.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3746,8 +3344,8 @@ Link: rtlwifi/rtl8723bs_nic.bin -> rtl8723bu_nic.bin
 Link: rtlwifi/rtl8723bs_ap_wowlan.bin -> rtl8723bu_ap_wowlan.bin
 Link: rtlwifi/rtl8723bs_wowlan.bin -> rtl8723bu_wowlan.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3805,8 +3403,8 @@ Info: rtl8192fu taken from Realtek driver version
 File: rtlwifi/rtl8192fufw.bin
 Version: 7.3
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3923,8 +3521,8 @@ File: rtl_nic/rtl8153c-1.fw
 File: rtl_nic/rtl8156a-2.fw
 File: rtl_nic/rtl8156b-2.fw
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 --------------------------------------------------------------------------
 
@@ -3976,8 +3574,8 @@ File: ar3k/ramps_0x11020100_40.dfu
 File: ar3k/AthrBT_0x31010100.dfu
 File: ar3k/ramps_0x31010100_40.dfu
 
-Licence: Redistributable. See LICENCE.atheros_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.atheros_firmware
+Licence: Redistributable. See LICENCE.atheros-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.atheros-firmware
 
 --------------------------------------------------------------------------
 
@@ -3986,8 +3584,8 @@ Driver: DFU Driver for Atheros bluetooth chipset AR3012
 File: ar3k/AthrBT_0x01020201.dfu
 File: ar3k/1020201coex/ramps_0x01020201_26_HighPriority.dfu
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ar3k for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ar3k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ar3k for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ar3k
 
 --------------------------------------------------------------------------
 
@@ -4005,8 +3603,8 @@ File: ar3k/30000/ar3kbdaddr.pst
 File: ar3k/30000/PS_ASIC.pst
 File: ar3k/30000/RamPatch.txt
 
-Licence: Redistributable. See LICENCE.atheros_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.atheros_firmware
+Licence: Redistributable. See LICENCE.atheros-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.atheros-firmware
 
 --------------------------------------------------------------------------
 
@@ -4042,8 +3640,8 @@ File: ath6k/AR6002/eeprom.bin
 File: ath6k/AR6002/athwlan.bin.z77
 File: ath6k/AR6002/data.patch.hw2_0.bin
 
-Licence: Redistributable. See LICENCE.atheros_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.atheros_firmware
+Licence: Redistributable. See LICENCE.atheros-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.atheros-firmware
 
 --------------------------------------------------------------------------
 
@@ -4113,11 +3711,11 @@ File: ath10k/WCN3990/hw1.0/notice.txt_wlanmdsp
 File: ath10k/WCN3990/hw1.0/shikra/firmware-5.bin
 File: ath10k/WCN3990/hw1.0/shikra/wlanmdsp.mbn
 Link: qcom/shikra/wlanmdsp.mbn -> ../../ath10k/WCN3990/hw1.0/shikra/wlanmdsp.mbn
-Version: WLAN.HL.3.3.7.c5-00226-QCAHLSWMTPL-1
+Version: WLAN.HL.3.3.7.c5-00282-QCAHLSWMTPL-1
 File: ath10k/WCN3990/hw1.0/shikra/notice.txt_wlanmdsp
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 File: ath10k/WCN3990/hw1.0/qcm2290/wlanmdsp.mbn
 Version: WLAN.HL.3.3.7.c2-00931-QCAHLSWMTPLZ-1
@@ -4179,11 +3777,11 @@ File: ath11k/WCN6855/hw2.0/regdb.bin
 File: ath11k/WCN6855/hw2.0/board-2.bin
 File: ath11k/WCN6855/hw2.0/amss.bin
 File: ath11k/WCN6855/hw2.0/m3.bin
-Version: WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.41
+Version: WLAN.HSP.1.1-03125-QCAHSPSWPL_V1_V2_SILICONZ_LITE-3.6510.45
 File: ath11k/WCN6855/hw2.0/Notice.txt
 File: ath11k/WCN6855/hw2.0/nfa765/amss.bin
 File: ath11k/WCN6855/hw2.0/nfa765/m3.bin
-Version: WLAN.HSP.1.1-04866.5-QCAHSPSWPL_V1_V2_SILICONZ_IOE-1
+Version: WLAN.HSP.1.1-05305-QCAHSPSWPL_V1_V2_SILICONZ_IOE-1
 File: ath11k/WCN6855/hw2.0/nfa765/Notice.txt
 Link: ath11k/WCN6855/hw2.1/regdb.bin -> ../hw2.0/regdb.bin
 Link: ath11k/WCN6855/hw2.1/board-2.bin -> ../hw2.0/board-2.bin
@@ -4240,8 +3838,8 @@ File: ath11k/QCA6698AQ/hw2.1/m3.bin
 Version: WLAN.HSP.1.1-04866.5-QCAHSPSWPL_V1_V2_SILICONZ_IOE-1
 File: ath11k/QCA6698AQ/hw2.1/Notice.txt
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 File: ath11k/WCN6750/hw1.0/qcm6490/wpss.mbn
 Version: WLAN.MSL.2.0.c2-00204-QCAMSLSWPLZ-1
@@ -4280,8 +3878,8 @@ File: ath12k/QCC2072/hw1.0/firmware-2.bin
 Version: WLAN.COL.1.0.c2-00277-QCACOLSWPL_V1_TO_SILICONZ-1
 File: ath12k/QCC2072/hw1.0/Notice.txt
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 --------------------------------------------------------------------------
 
@@ -4312,8 +3910,8 @@ File: ath6k/AR6003.1/hw2.1.1/data.patch.bin
 File: ath6k/AR6003.1/hw2.1.1/endpointping.bin
 File: ath6k/AR6003.1/hw2.1.1/otp.bin
 
-License: Redistributable. See LICENCE.atheros_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.atheros_firmware
+License: Redistributable. See LICENCE.atheros-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.atheros-firmware
 
 --------------------------------------------------------------------------
 
@@ -4325,8 +3923,8 @@ File: ar3k/30101coex/PS_ASIC_aclHighPri.pst
 File: ar3k/30101coex/PS_ASIC.pst
 File: ar3k/30101coex/RamPatch.txt
 
-License: Redistributable. See LICENCE.atheros_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.atheros_firmware
+License: Redistributable. See LICENCE.atheros-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.atheros-firmware
 
 --------------------------------------------------------------------------
 
@@ -4367,8 +3965,8 @@ Driver: ar5523 - Atheros AR5523 based USB Wifi dongles
 
 File: ar5523.bin
 
-Licence: Redistributable. See LICENCE.atheros_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.atheros_firmware
+Licence: Redistributable. See LICENCE.atheros-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.atheros-firmware
 
 --------------------------------------------------------------------------
 
@@ -4595,8 +4193,8 @@ File: intel/ibt-02a2-01a1.sfi
 File: intel/ibt-02a2-01a1.ddc
 Version: BT_Scorpius2_S_REL92087_24.90.26441.92087
 
-Licence: Redistributable. See LICENCE.ibt_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.ibt_firmware
+Licence: Redistributable. See LICENCE.ibt-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.ibt-firmware
 
 File: rtl_bt/rtl8192ee_fw.bin
 File: rtl_bt/rtl8192eu_fw.bin
@@ -4609,6 +4207,8 @@ Link: rtl_bt/rtl8723bs_config-OBDA8723.bin -> rtl8723bs_config.bin
 Link: rtl_bt/rtl8723bs_config-OBDA0623.bin -> rtl8723bs_config.bin
 File: rtl_bt/rtl8723cs_xx_fw.bin
 File: rtl_bt/rtl8723cs_xx_config.bin
+File: rtl_bt/rtl8723ds_fw.bin
+File: rtl_bt/rtl8723ds_config.bin
 File: rtl_bt/rtl8761a_fw.bin
 Link: rtl_bt/rtl8761a_config.bin -> rtl8761bu_config.bin
 File: rtl_bt/rtl8761b_fw.bin
@@ -4646,8 +4246,8 @@ Link: rtl_bt/rtl8852btu_config.bin -> rtl8761bu_config.bin
 File: rtl_bt/rtl8922au_fw.bin
 File: rtl_bt/rtl8922au_config.bin
 
-Licence: Redistributable. See LICENCE.rtlwifi_firmware.txt for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi_firmware.txt
+Licence: Redistributable. See LICENCE.rtlwifi-firmware.txt for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.rtlwifi-firmware.txt
 
 Info:
 Found in vendor driver, linux_bt_usb_2.11.20140423_8723be.rar
@@ -4662,8 +4262,8 @@ Driver: btmtk_usb - Bluetooth USB driver
 File: mediatek/mt7650.bin
 Link: mt7650.bin -> mediatek/mt7650.bin
 
-Licence: Redistributable. See LICENCE.ralink_a_mediatek_company_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.ralink_a_mediatek_company_firmware
+Licence: Redistributable. See LICENCE.ralink-a-mediatek-company-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.ralink-a-mediatek-company-firmware
 
 --------------------------------------------------------------------------
 
@@ -4711,6 +4311,7 @@ Version: 2025-2-20
 File: amd/amd_sev_fam19h_modelaxh.sbin
 Version: 2025-2-20
 File: amd/amd_sev_fam1ah_model0xh.sbin
+Link: amd_sev_fam1ah_model1xh.sbin -> amd/amd_sev_fam1ah_model0xh.sbin
 Version: 2025-2-20
 File: amd/README.md
 
@@ -4815,12 +4416,12 @@ Link: qat_c62x.bin -> intel/qat/qat_c62x.bin
 File: intel/qat/qat_c62x_mmp.bin
 Link: qat_c62x_mmp.bin -> intel/qat/qat_c62x_mmp.bin
 File: intel/qat/qat_4xxx.bin
-Version: 1.2.80
+Version: 1.2.91
 Link: qat_4xxx.bin -> intel/qat/qat_4xxx.bin
 File: intel/qat/qat_4xxx_mmp.bin
 Link: qat_4xxx_mmp.bin -> intel/qat/qat_4xxx_mmp.bin
 File: intel/qat/qat_402xx.bin
-Version: 1.2.80
+Version: 1.2.91
 Link: qat_402xx.bin -> intel/qat/qat_402xx.bin
 File: intel/qat/qat_402xx_mmp.bin
 Link: qat_402xx_mmp.bin -> intel/qat/qat_402xx_mmp.bin
@@ -4830,8 +4431,8 @@ Link: qat_420xx.bin -> intel/qat/qat_420xx.bin
 File: intel/qat/qat_420xx_mmp.bin
 Link: qat_420xx_mmp.bin -> intel/qat/qat_420xx_mmp.bin
 
-Licence: Redistributable. See LICENCE.qat_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.qat_firmware
+Licence: Redistributable. See LICENCE.qat-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.qat-firmware
 
 --------------------------------------------------------------------------
 
@@ -4865,8 +4466,8 @@ File: r8a779x_usb3_v1.dlmem
 File: r8a779x_usb3_v2.dlmem
 File: r8a779x_usb3_v3.dlmem
 
-Licence: Redistributable. See LICENCE.r8a779x_usb3 for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.r8a779x_usb3
+Licence: Redistributable. See LICENCE.r8a779x-usb3 for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.r8a779x-usb3
 
 --------------------------------------------------------------------------
 
@@ -4874,8 +4475,8 @@ Driver: snd_soc_sst_acpi
 
 File: intel/fw_sst_0f28.bin-48kHz_i2s_master
 
-License: Redistributable. See LICENCE.fw_sst_0f28 for details
-SPDX-License-Identifier: LicenseRef-LICENCE.fw_sst_0f28
+License: Redistributable. See LICENCE.fw-sst-0f28 for details
+SPDX-License-Identifier: LicenseRef-LICENCE.fw-sst-0f28
 
 --------------------------------------------------------------------------
 
@@ -4926,9 +4527,13 @@ Version: 10.23.00.8551
 Link: intel/dsp_fw_cnl.bin -> avs/cnl/dsp_basefw.bin
 File: intel/avs/lkf/dsp_basefw.bin
 Version: 10.28.00.12823
+File: intel/avs/adl/dsp_basefw.bin
+Version: 10.35.00.11681
+File: intel/avs/adl_n/dsp_basefw.bin
+Version: 10.35.00.11681
 
-License: Redistributable. See LICENCE.adsp_sst for details
-SPDX-License-Identifier: LicenseRef-LICENCE.adsp_sst
+License: Redistributable. See LICENCE.adsp-sst for details
+SPDX-License-Identifier: LicenseRef-LICENCE.adsp-sst
 
 File: intel/avs/da7219-tplg.bin
 File: intel/avs/dmic-tplg.bin
@@ -4958,8 +4563,8 @@ Driver: snd_intel_sst_core
 File: intel/fw_sst_0f28.bin
 File: intel/fw_sst_0f28_ssp0.bin
 
-License: Redistributable. See LICENCE.fw_sst_0f28 for details
-SPDX-License-Identifier: LicenseRef-LICENCE.fw_sst_0f28
+License: Redistributable. See LICENCE.fw-sst-0f28 for details
+SPDX-License-Identifier: LicenseRef-LICENCE.fw-sst-0f28
 
 --------------------------------------------------------------------------
 
@@ -4968,8 +4573,8 @@ Driver: snd_intel_sst_core
 File: intel/fw_sst_22a8.bin
 Version: 01.0B.02.02
 
-License: Redistributable. See LICENCE.fw_sst_0f28 for details
-SPDX-License-Identifier: LicenseRef-LICENCE.fw_sst_0f28
+License: Redistributable. See LICENCE.fw-sst-0f28 for details
+SPDX-License-Identifier: LicenseRef-LICENCE.fw-sst-0f28
 
 --------------------------------------------------------------------------
 
@@ -4980,16 +4585,16 @@ Version: 8.20.00.969
 File: intel/dsp_fw_release_v3402.bin
 Version: 9.21.00.3402_161
 
-License: Redistributable. See LICENCE.adsp_sst for details
-SPDX-License-Identifier: LicenseRef-LICENCE.adsp_sst
+License: Redistributable. See LICENCE.adsp-sst for details
+SPDX-License-Identifier: LicenseRef-LICENCE.adsp-sst
 
 File: intel/dsp_fw_bxtn_v2219.bin
 Version: 9.22.01.2219_64
 File: intel/dsp_fw_bxtn_v3366.bin
 Version: 9.22.01.3366_157
 
-License: Redistributable. See LICENCE.adsp_sst for details
-SPDX-License-Identifier: LicenseRef-LICENCE.adsp_sst
+License: Redistributable. See LICENCE.adsp-sst for details
+SPDX-License-Identifier: LicenseRef-LICENCE.adsp-sst
 
 File: intel/dsp_fw_kbl_v701.bin
 Version: 9.21.00.701
@@ -5006,8 +4611,8 @@ Version: 9.21.00.3420_163
 File: intel/dsp_fw_kbl_v3402.bin
 Version: 9.21.00.3402_161
 
-License: Redistributable. See LICENCE.adsp_sst for details
-SPDX-License-Identifier: LicenseRef-LICENCE.adsp_sst
+License: Redistributable. See LICENCE.adsp-sst for details
+SPDX-License-Identifier: LicenseRef-LICENCE.adsp-sst
 
 File: intel/dsp_fw_glk_v1814.bin
 Version: 9.92.01.1814
@@ -5023,8 +4628,8 @@ Version: 10.00.00.1191
 File: intel/dsp_fw_cnl_v1858.bin
 Version: 10.23.00.1858
 
-License: Redistributable. See LICENCE.adsp_sst for details
-SPDX-License-Identifier: LicenseRef-LICENCE.adsp_sst
+License: Redistributable. See LICENCE.adsp-sst for details
+SPDX-License-Identifier: LicenseRef-LICENCE.adsp-sst
 
 --------------------------------------------------------------------------
 
@@ -5236,8 +4841,8 @@ Link: qca/nvm_usb_00190200_010e.bin -> nvm_usb_00190200.bin
 Link: qca/nvm_usb_00190200_0110.bin -> nvm_usb_00190200.bin
 Link: qca/nvm_usb_00190200_0112.bin -> nvm_usb_00190200.bin
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k and NOTICE.qca for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 --------------------------------------------------------------------------
 
@@ -5305,8 +4910,8 @@ File: qca/nvm_00440302.bin
 File: qca/nvm_00440302_eu.bin
 File: qca/nvm_00440302_i2s_eu.bin
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k and NOTICE.qca for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 --------------------------------------------------------------------------
 
@@ -5319,8 +4924,8 @@ Version: BTFW.ORNE.1.0.1-00155-PATCH-1
 File: qca/ornbcscal10.bin
 Version: BTFW.ORNE.1.0.1-00155-PATCH-1
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k and NOTICE.qca for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 --------------------------------------------------------------------------
 
@@ -5335,8 +4940,8 @@ Version: BTFW.ORNE.1.1.0-00391-PATCH-1
 File: qca/ornbcscal11.bin
 Version: BTFW.ORNE.1.1.0-00391-PATCH-1
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k and NOTICE.qca for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 -------------------------------------------------------------------------
 
@@ -5380,26 +4985,23 @@ Version: BTFM.CHE.3.2.0.c2-00044-QCACHROMZ-1
 File: qca/crnv32.bin
 File: qca/crnv32u.bin
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k and NOTICE.qca for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 --------------------------------------------------------------------------
 
 Driver: qca - Qualcomm Atheros Bluetooth support for WCN6750 chips
 
 File: qca/msbtfw11.mbn
-Version: BTFW.MOSELLE.1.1.3-00106-MSL_PATCHZ-1
+Version: BTFW.MOSELLE.1.1.3-00107-MSL_PATCHZ-2
 File: qca/msbtfw11.tlv
-Version: BTFW.MOSELLE.1.1.3-00106-MSL_PATCHZ-1
+Version: BTFW.MOSELLE.1.1.3-00107-MSL_PATCHZ-2
 File: qca/msnv11.bin
-Version: BTFW.MOSELLE.1.1.3-00106-MSL_PATCHZ-1
 File: qca/msnv11.b0a
-Version: BTFW.MOSELLE.1.1.3-00106-MSL_PATCHZ-1
 File: qca/msnv11.b09
-Version: BTFW.MOSELLE.1.1.3-00106-MSL_PATCHZ-1
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k and NOTICE.qca for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 --------------------------------------------------------------------------
 
@@ -5437,8 +5039,8 @@ Version: BTFM.HSP.1.0.0-00978-QCAHSPROMZ-2
 File: qca/wcnhpnv10.bin
 File: qca/wcnhpnv10.b06
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k and NOTICE.qca for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 --------------------------------------------------------------------------
 
@@ -5480,8 +5082,8 @@ File: qca/hpnv21g.bb8
 File: qca/hpnv21g.b10c
 File: qca/hpnv21g.b111
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k and NOTICE.qca for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 --------------------------------------------------------------------------
 
@@ -5519,8 +5121,8 @@ File: qca/QCA6698/hpnv21.b206
 File: qca/QCA6698/hpnv21.b207
 File: qca/QCA6698/hpnv21.bin
 
-Licence: Redistributable. See LICENSE.qcom and NOTICE.qca for details
-SPDX-License-Identifier: LicenseRef-LICENSE.qcom
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qca for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 -------------------------------------------------------------------------
 
@@ -5538,8 +5140,8 @@ Version: v1.7.2
 File: liquidio/lio_410nv_nic.bin
 Version: v1.7.2
 
-Licence: Redistributable. See LICENCE.cavium_liquidio for details
-SPDX-License-Identifier: LicenseRef-LICENCE.cavium_liquidio
+Licence: Redistributable. See LICENCE.cavium-liquidio for details
+SPDX-License-Identifier: LicenseRef-LICENCE.cavium-liquidio
 
 --------------------------------------------------------------------------
 
@@ -5928,10 +5530,10 @@ File: i915/xe2lpd_dmc.bin
 Version: DMC API/APB ver 2 release 29 for Xe2LPD
 
 File: i915/xe3lpd_dmc.bin
-Version: DMC API/APB ver 2 release 36 for Xe3LPD
+Version: DMC API/APB ver 2 release 38 for Xe3LPD
 
 File: i915/xe3lpd_3002_dmc.bin
-Version: DMC API/APB ver 2 release 31 for Xe3LPD_3002
+Version: DMC API/APB ver 2 release 33 for Xe3LPD_3002
 
 File: i915/xe3p_lpd_dmc.bin
 Version: DMC API/APB ver 2 release 44 for Xe3p_LPD
@@ -6220,6 +5822,27 @@ File: nvidia/gv100/nvdec/scrubber.bin
 File: nvidia/gv100/sec2/desc.bin
 File: nvidia/gv100/sec2/image.bin
 File: nvidia/gv100/sec2/sig.bin
+
+Link: nvidia/gv11b/acr/bl.bin -> ../../gv100/acr/unload_bl.bin
+File: nvidia/gv11b/acr/ucode_load.bin
+File: nvidia/gv11b/gr/fecs_bl.bin
+File: nvidia/gv11b/gr/fecs_data.bin
+File: nvidia/gv11b/gr/fecs_inst.bin
+File: nvidia/gv11b/gr/fecs_sig.bin
+File: nvidia/gv11b/gr/gpccs_bl.bin
+File: nvidia/gv11b/gr/gpccs_data.bin
+File: nvidia/gv11b/gr/gpccs_inst.bin
+File: nvidia/gv11b/gr/gpccs_sig.bin
+File: nvidia/gv11b/gr/sw_bundle_init.bin
+File: nvidia/gv11b/gr/sw_ctx.bin
+Link: nvidia/gv11b/gr/sw_method_init.bin -> ../../gv100/gr/sw_method_init.bin
+File: nvidia/gv11b/gr/sw_nonctx.bin
+Link: nvidia/gv11b/gr/sw_veid_bundle_init.bin -> ../../tu102/gr/sw_veid_bundle_init.bin
+File: nvidia/gv11b/pmu/desc.bin
+File: nvidia/gv11b/pmu/image.bin
+File: nvidia/gv11b/pmu/sig.bin
+Version: l4t-r35.7.0
+
 File: nvidia/tu102/acr/bl.bin
 File: nvidia/tu102/acr/ucode_ahesasc.bin
 File: nvidia/tu102/acr/ucode_asb.bin
@@ -6515,8 +6138,8 @@ Version: 0x4755
 File: hfi1_sbus.fw
 Version: 0x10130001
 
-Licence: Redistributable. See LICENSE.hfi1_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENSE.hfi1_firmware
+Licence: Redistributable. See LICENSE.hfi1-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENSE.hfi1-firmware
 
 --------------------------------------------------------------------------
 
@@ -6571,7 +6194,7 @@ Version: v0.0.9
 File: mediatek/mt8192/scp.img
 Version: v2.0.20536
 File: mediatek/mt8195/scp.img
-Version: v2.0.21961
+Version: v2.0.30178
 File: mediatek/mt8188/scp_c0.img
 Link: mediatek/mt8188/scp.img -> scp_c0.img
 Version: v2.0.30090
@@ -6641,8 +6264,8 @@ File: mediatek/mt7662_rom_patch.bin
 Version: 0.0.2_P69
 Link: mt7662_rom_patch.bin -> mediatek/mt7662_rom_patch.bin
 
-Licence: Redistributable. See LICENCE.ralink_a_mediatek_company_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENCE.ralink_a_mediatek_company_firmware
+Licence: Redistributable. See LICENCE.ralink-a-mediatek-company-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENCE.ralink-a-mediatek-company-firmware
 
 --------------------------------------------------------------------------
 
@@ -6782,9 +6405,9 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7920 - MediaTek MT7920 Wireless MACs
 
 File: mediatek/WIFI_MT7961_patch_mcu_1a_2_hdr.bin
-Version: 20260224110857a
+Version: 20261207090853a
 File: mediatek/WIFI_RAM_CODE_MT7961_1a.bin
-Version: 20260224110939
+Version: 20261207090802
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
@@ -6794,7 +6417,7 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7920 - MediaTek MT7920 bluetooth chipset
 
 File: mediatek/BT_RAM_CODE_MT7961_1a_2_hdr.bin
-Version: 20260224111231
+Version: 20261207091145
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
@@ -6804,9 +6427,9 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7921 - MediaTek MT7921 Wireless MACs
 
 File: mediatek/WIFI_MT7961_patch_mcu_1_2_hdr.bin
-Version: 20260224110909a
+Version: 20261207090846a
 File: mediatek/WIFI_RAM_CODE_MT7961_1.bin
-Version: 20260224110949
+Version: 20261207090802
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
@@ -6816,7 +6439,7 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7921 - MediaTek MT7921 bluetooth chipset
 
 File: mediatek/BT_RAM_CODE_MT7961_1_2_hdr.bin
-Version: 20260224111243
+Version: 20261207091133
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
@@ -6826,9 +6449,9 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7922 - MediaTek MT7922 Wireless MACs
 
 File: mediatek/WIFI_MT7922_patch_mcu_1_1_hdr.bin
-Version: 20261027203145a
+Version: 20261202143209a
 File: mediatek/WIFI_RAM_CODE_MT7922_1.bin
-Version: 20261027203227
+Version: 20261202143312
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
@@ -6838,7 +6461,7 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7922 - MediaTek MT7922 bluetooth chipset
 
 File: mediatek/BT_RAM_CODE_MT7922_1_1_hdr.bin
-Version: 20261027203403
+Version: 20261202143719
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
@@ -6848,9 +6471,9 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7925 - MediaTek MT7925 Wireless MACs
 
 File: mediatek/mt7925/WIFI_MT7925_PATCH_MCU_1_1_hdr.bin
-Version: 20261016232915a
+Version: 20261126112940a
 File: mediatek/mt7925/WIFI_RAM_CODE_MT7925_1_1.bin
-Version: 20261016233029
+Version: 20261126113102
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
@@ -6860,7 +6483,7 @@ SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
 Driver: mt7925 - MediaTek MT7925 bluetooth chipset
 
 File: mediatek/mt7925/BT_RAM_CODE_MT7925_1_1_hdr.bin
-Version: 20261016233221
+Version: 20261126113256
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
@@ -6873,6 +6496,32 @@ File: mediatek/mt7927/WIFI_MT6639_PATCH_MCU_2_1_hdr.bin
 Version: 20260414133750a
 File: mediatek/mt7927/WIFI_RAM_CODE_MT6639_2_1.bin
 Version: 20260414134255
+
+Licence: Redistributable. See LICENCE.mediatek for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
+
+--------------------------------------------------------------------------
+
+Driver: mt7928 - MediaTek MT7928 Wireless MACs
+
+File: mediatek/mt7928/CBMCU_CODE_MT7935_1_1.bin
+Version: 20261130T140504
+File: mediatek/mt7928/WIFI_MT7935_PATCH_MCU_1_1_hdr.bin
+Version: 20261130140526a
+File: mediatek/mt7928/WIFI_MT7935_PHY_RAM_CODE_1_1.bin
+Version: 20261130140516
+File: mediatek/mt7928/WIFI_RAM_CODE_MT7935_1_1.bin
+Version: 20261130140707
+
+Licence: Redistributable. See LICENCE.mediatek for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
+
+--------------------------------------------------------------------------
+
+Driver: mt7928 - MediaTek MT7928 bluetooth chipset
+
+File: mediatek/mt7928/BT_RAM_CODE_MT7935_1_1_hdr.bin
+Version: 20261130140646
 
 Licence: Redistributable. See LICENCE.mediatek for details.
 SPDX-License-Identifier: LicenseRef-LICENCE.mediatek
@@ -7090,8 +6739,8 @@ File: wil6210.fw
 File: wil6210.brd
 Version: 5.2.0.18
 
-Licence: Redistributable. See LICENSE.QualcommAtheros_ath10k for details
-SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros_ath10k
+Licence: Redistributable. See LICENSE.QualcommAtheros-ath10k for details
+SPDX-License-Identifier: LicenseRef-LICENSE.QualcommAtheros-ath10k
 
 --------------------------------------------------------------------------
 
@@ -7112,6 +6761,14 @@ Link: qcom/venus-5.2/venus.mdt -> venus.mbn
 
 Version: VIDEO.VE.5.2-00023-PROD-2
 
+File: qcom/vpu/vpu20_p1.mbn
+Link: qcom/vpu-2.0/venus.mbn -> ../vpu/vpu20_p1.mbn
+
+Version: VIDEO.VPU.2.0-00055-PROD-1
+
+Licence: Redistributable. See LICENSE.qcom and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom
+
 File: qcom/venus-5.4/venus.mbn
 Link: qcom/venus-5.4/venus.mdt -> venus.mbn
 
@@ -7121,19 +6778,14 @@ File: qcom/venus-6.0/venus.mbn
 
 Version: VIDEO.VE.6.0-00055-PROD-1
 
-File: qcom/vpu/vpu20_p1.mbn
-Link: qcom/vpu-2.0/venus.mbn -> ../vpu/vpu20_p1.mbn
-
-Version: VIDEO.VPU.2.0-00055-PROD-1
-
 File: qcom/vpu/vpu20_p4.mbn
 Link: qcom/vpu-1.0/venus.mbn -> ../vpu/vpu20_p4.mbn
 Link: qcom/vpu-1.0/venus.mdt -> ../vpu/vpu20_p4.mbn
 
 Version: VIDEO.VPU.1.0-00119
 
-Licence: Redistributable. See LICENSE.qcom and NOTICE.qcom for details
-SPDX-License-Identifier: LicenseRef-LICENSE.qcom
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 Binary files supplied originally from
 https://developer.qualcomm.com/hardware/dragonboard-410c/tools
@@ -7154,10 +6806,6 @@ File: qcom/vpu/vpu20_p1_gen2_s6.mbn
 Link: qcom/vpu/vpu20_p1_gen2.mbn -> vpu20_p1_gen2_s6.mbn
 
 Version: VIDEO.VPU.3.4-0059
-
-File: qcom/vpu/vpu20_p4_gen2_s6.mbn
-
-Version: video-firmware.2.4.2-39cc47c1d64195c749014787e6ab938cc34a4071
 
 File: qcom/vpu/vpu20_p4_sm8450_s7.mbn
 
@@ -7206,6 +6854,13 @@ File: qcom/vpu/vpu50_p2_s8.mbn
 
 Version: VIDEO.VPU.5.0-0039
 
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
+
+File: qcom/vpu/vpu20_p4_gen2_s6.mbn
+
+Version: video-firmware.2.4.2-39cc47c1d64195c749014787e6ab938cc34a4071
+
 Licence: Redistributable. See LICENSE.qcom and NOTICE.qcom for details
 SPDX-License-Identifier: LicenseRef-LICENSE.qcom
 
@@ -7218,8 +6873,8 @@ Version: 3.3
 File: imx/sdma/sdma-imx7d.bin
 Version: 4.2
 
-Licence: Redistributable. See LICENSE.sdma_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENSE.sdma_firmware
+Licence: Redistributable. See LICENSE.sdma-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENSE.sdma-firmware
 
 --------------------------------------------------------------------------
 
@@ -7227,8 +6882,6 @@ Driver: adreno - Qualcomm Adreno GPU firmware
 
 File: qcom/leia_pfp_470.fw
 File: qcom/leia_pm4_470.fw
-File: qcom/a225_pfp.fw
-File: qcom/a225_pm4.fw
 File: qcom/a300_pfp.fw
 Link: a300_pfp.fw -> qcom/a300_pfp.fw
 File: qcom/a300_pm4.fw
@@ -7247,27 +6900,13 @@ Version: v0.09
 Link: qcom/a530_zap.mdt -> apq8096/a530_zap.mbn
 File: qcom/qrb4210/a610_zap.mbn
 Version: v0.20
-File: qcom/qcs615/a612_zap.mbn
-Version: v0.21
-File: qcom/a612_rgmu.bin
-Version: v2.11
-File: qcom/a623_gmu.bin
-Version: v3.06.01
-File: qcom/qcs8300/a623_zap.mbn
-Version: v0.12
 File: qcom/a630_gmu.bin
 File: qcom/a630_sqe.fw
 Version: v2.07
 File: qcom/sdm845/a630_zap.mbn
 Version: v0.19
-File: qcom/a640_gmu.bin
-Version: v1.05
-File: qcom/sm8150/a640_zap.mbn
-Version: v0.20
 File: qcom/a650_gmu.bin
 Version: v2.1.8
-File: qcom/a650_sqe.fw
-Version: v1.12
 File: qcom/sm8250/a650_zap.mbn
 Version: v0.10
 File: qcom/a660_gmu.bin
@@ -7280,12 +6919,36 @@ Link: qcom/qcs6490/a660_zap.mbn -> ../qcm6490/a660_zap.mbn
 Link: qcom/sm8350/a660_zap.mbn -> ../qcm6490/a660_zap.mbn
 File: qcom/a663_gmu.bin
 Version: v3.05.01
+File: qcom/qcm2290/a702_zap.mbn
+Version: v0.05
+File: qcom/gen70500_gmu.bin
+Version: v4.03.11
+File: qcom/gen70500_sqe.fw
+Version: v1.62
+
+Licence: Redistributable. See LICENSE.qcom and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom
+
+File: qcom/a225_pfp.fw
+File: qcom/a225_pm4.fw
+File: qcom/qcs615/a612_zap.mbn
+Version: v0.21
+File: qcom/a612_rgmu.bin
+Version: v2.11
+File: qcom/a623_gmu.bin
+Version: v3.06.01
+File: qcom/qcs8300/a623_zap.mbn
+Version: v0.12
+File: qcom/a640_gmu.bin
+Version: v1.05
+File: qcom/sm8150/a640_zap.mbn
+Version: v0.20
+File: qcom/a650_sqe.fw
+Version: v1.12
 File: qcom/sa8775p/a663_zap.mbn
 Version: v0.09
 File: qcom/a702_sqe.fw
 Version: v0.49
-File: qcom/qcm2290/a702_zap.mbn
-Version: v0.05
 File: qcom/shikra/a704_zap.mbn
 Version: v0.05
 File: qcom/a730_sqe.fw
@@ -7300,12 +6963,9 @@ File: qcom/gmu_gen70200.bin
 Version: v4.01.09
 File: qcom/sm8550/a740_zap.mbn
 Version: v0.11
-File: qcom/gen70500_gmu.bin
-Version: v4.03.11
-File: qcom/gen70500_sqe.fw
-Version: v1.62
 File: qcom/x1e80100/gen70500_zap.mbn
 Version: v0.15
+Link: qcom/x1e80100/Thundercomm/DEVKIT/qcdxkmsuc8380.mbn -> ../../gen70500_zap.mbn
 File: qcom/gen70900_aqe.fw
 Version: v0.23
 File: qcom/gen70900_sqe.fw
@@ -7374,8 +7034,8 @@ Version: v0.05
 Link: qcom/gen81400_gmu.bin -> gen81100_gmu.bin
 Link: qcom/maili/gen81400_zap.mbn -> ../hawi/gen81100_zap.mbn
 
-Licence: Redistributable. See LICENSE.qcom and NOTICE.qcom for details
-SPDX-License-Identifier: LicenseRef-LICENSE.qcom
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 Binary files supplied originally from
 https://developer.qualcomm.com/hardware/dragonboard-410c/tools
@@ -7422,93 +7082,65 @@ File: qcom/apq8016/WCNSS_qcom_wlan_nv_sbc.bin
 # qcom/apq8096
 File: qcom/apq8096/adsp.mbn
 Version: ADSP.8996.2.7.1-00138
-RawFile: qcom/apq8096/adspr.jsn
-RawFile: qcom/apq8096/adspua.jsn
 File: qcom/apq8096/mba.mbn
 File: qcom/apq8096/modem.mbn
 Version: MPSS.TH.2.0.1-00481
-RawFile: qcom/apq8096/modemr.jsn
 
 # qcom/qcm2290
 File: qcom/qcm2290/adsp.mbn
 Version: ADSP.VT.5.4.1.c4-00013-KAMORTA-1
-RawFile: qcom/qcm2290/adspr.jsn
-RawFile: qcom/qcm2290/adsps.jsn
-RawFile: qcom/qcm2290/adspua.jsn
 File: qcom/qcm2290/modem.mbn
 Version: MPSS.HA.1.1-00435-KD_ALL_PACK-1
-RawFile: qcom/qcm2290/modemr.jsn
-RawFile: qcom/qcm2290/modemuw.jsn
 
 # qcom/qcm6490
-File: qcom/qcm6490/adsp.mbn
-Version: ADSP.HT.5.5.c8-00256.2-KODIAK-1
-RawFile: qcom/qcm6490/adspr.jsn
-RawFile: qcom/qcm6490/adsps.jsn
-RawFile: qcom/qcm6490/adspua.jsn
-RawFile: qcom/qcm6490/battmgr.jsn
-File: qcom/qcm6490/cdsp.mbn
-Version: CDSP.HT.2.5.c3-00134-KODIAK-1
-RawFile: qcom/qcm6490/cdspr.jsn
 File: qcom/qcm6490/ipa_fws.mbn
 
 # qcom/qcs6490
-Link: qcom/qcs6490/adsp.mbn -> ../qcm6490/adsp.mbn
-Link: qcom/qcs6490/adspr.jsn -> ../qcm6490/adspr.jsn
-Link: qcom/qcs6490/adsps.jsn -> ../qcm6490/adsps.jsn
-Link: qcom/qcs6490/adspua.jsn -> ../qcm6490/adspua.jsn
-Link: qcom/qcs6490/battmgr.jsn -> ../qcm6490/battmgr.jsn
-Link: qcom/qcs6490/cdsp.mbn -> ../qcm6490/cdsp.mbn
-Link: qcom/qcs6490/cdspr.jsn -> ../qcm6490/cdspr.jsn
 File: qcom/qcs6490/radxa/dragon-q6a/adsp.mbn
 Version: ADSP.HT.5.5.c9-00028-KODIAK-2
-RawFile: qcom/qcs6490/radxa/dragon-q6a/adspr.jsn
-RawFile: qcom/qcs6490/radxa/dragon-q6a/adspua.jsn
 File: qcom/qcs6490/radxa/dragon-q6a/cdsp.mbn
 Version: CDSP.HT.2.5.c4-00004-KODIAK-1
-RawFile: qcom/qcs6490/radxa/dragon-q6a/cdspr.jsn
 File: qcom/qcs6490/Thundercomm/RubikPi3/adsp.mbn
 Version: ADSP.HT.5.5.c8-00256.2-KODIAK-1
-RawFile: qcom/qcs6490/Thundercomm/RubikPi3/adspr.jsn
-RawFile: qcom/qcs6490/Thundercomm/RubikPi3/adsps.jsn
-RawFile: qcom/qcs6490/Thundercomm/RubikPi3/adspua.jsn
+
+Licence: Redistributable. See LICENSE.qcom and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom
+
+# qcom/qcm6490 and qcom/qcs6490
+File: qcom/qcm6490/adsp.mbn
+Version: ADSP.HT.5.5.c8-00256.2-KODIAK-1
+File: qcom/qcm6490/cdsp.mbn
+Version: CDSP.HT.2.5.c3-00134-KODIAK-1
+Link: qcom/qcs6490/adsp.mbn -> ../qcm6490/adsp.mbn
+Link: qcom/qcs6490/cdsp.mbn -> ../qcm6490/cdsp.mbn
+
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 # qcom/qcs615
 File: qcom/qcs615/adsp.mbn
-Version: ADSP.VT.5.2.c6-00095-SM6150-8
-RawFile: qcom/qcs615/adspr.jsn
-RawFile: qcom/qcs615/adsps.jsn
-RawFile: qcom/qcs615/adspua.jsn
+Version: ADSP.VT.5.2.c6-00105-SM6150-2
 File: qcom/qcs615/cdsp.mbn
 Version: CDSP.VT.2.2.c4-00019-SM6150-1
-RawFile: qcom/qcs615/cdspr.jsn
+
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 # qcom/qrb4210
 File: qcom/qrb4210/adsp.mbn
 Version: ADSP.VT.5.4.1.c4-00013-KAMORTA-1
-RawFile: qcom/qrb4210/adspr.jsn
-RawFile: qcom/qrb4210/adsps.jsn
-RawFile: qcom/qrb4210/adspua.jsn
 File: qcom/qrb4210/cdsp.mbn
 Version: CDSP.VT.2.4.1-00269-KAMORTA-1
-RawFile: qcom/qrb4210/cdspr.jsn
 File: qcom/qrb4210/modem.mbn
 Version: MPSS.HA.1.1-00435-KD_ALL_PACK-1
-RawFile: qcom/qrb4210/modemr.jsn
-RawFile: qcom/qrb4210/modemuw.jsn
 
 # qcom/sdm845
 File: qcom/sdm845/adsp.mbn
 Version: ADSP.HT.4.0-00593-SDM845-1
-RawFile: qcom/sdm845/adspr.jsn
-RawFile: qcom/sdm845/adspua.jsn
 File: qcom/sdm845/cdsp.mbn
 Version: CDSP.HT.1.0-00559-SDM845-1
-RawFile: qcom/sdm845/cdspr.jsn
 File: qcom/sdm845/Thundercomm/db845c/slpi.mbn
 Version: SLPI.HY.1.0-00365-SDM845AZL-1
-RawFile: qcom/sdm845/Thundercomm/db845c/slpir.jsn
-RawFile: qcom/sdm845/Thundercomm/db845c/slpius.jsn
 File: qcom/sdm845/SHIFT/axolotl/a630_zap.mbn
 Version: v0.20
 Info: Extracted from the SHIFT6mq's vendor partition
@@ -7516,21 +7148,12 @@ Info: Extracted from the SHIFT6mq's vendor partition
 # qcom/sm8250
 File: qcom/sm8250/adsp.mbn
 Version: ADSP.HT.5.3.c2-00082-SM8250-1
-RawFile: qcom/sm8250/adspr.jsn
-RawFile: qcom/sm8250/adspua.jsn
 File: qcom/sm8250/cdsp.mbn
 Version: CDSP.HT.2.3.c1-00076-SM8250-1
-RawFile: qcom/sm8250/cdspr.jsn
 File: qcom/sm8250/Thundercomm/RB5/slpi.mbn
 Version: SLPI.HY.3.1-00049-SM8250AZL-2
-RawFile: qcom/sm8250/Thundercomm/RB5/slpir.jsn
-RawFile: qcom/sm8250/Thundercomm/RB5/slpius.jsn
 
 # Lenovo X13s
-RawFile: qcom/sc8280xp/LENOVO/21BX/adspr.jsn
-RawFile: qcom/sc8280xp/LENOVO/21BX/adspua.jsn
-RawFile: qcom/sc8280xp/LENOVO/21BX/battmgr.jsn
-RawFile: qcom/sc8280xp/LENOVO/21BX/cdspr.jsn
 File: qcom/sc8280xp/LENOVO/21BX/qcadsp8280.mbn
 Version: ADSP.HT.5.6.c2-00013-MAKENA-1.75542.4
 File: qcom/sc8280xp/LENOVO/21BX/qccdsp8280.mbn
@@ -7547,29 +7170,15 @@ Version: ADSP.HT.5.6.c2-00037-MAKENA-1
 # Lenovo T14s G6
 File: qcom/x1e80100/LENOVO/21N1/qcvss8380.mbn
 Version: VIDEO.VPU.3.1-0085
-RawFile: qcom/x1e80100/LENOVO/21N1/adspua.jsn
-File: qcom/x1e80100/cdsp.mbn
-File: qcom/x1e80100/cdsp_dtb.mbn
-Version: CDSP.HT.2.9.c1-00094-HAMOA-1
-RawFile: qcom/x1e80100/cdspr.jsn
 File: qcom/x1e80100/LENOVO/21N1/qcadsp8380.mbn
 Version: ADSP.HT.5.9.c7-00004-HAMOA-1
 File: qcom/x1e80100/LENOVO/21N1/adsp_dtbs.elf
-RawFile: qcom/x1e80100/LENOVO/21N1/adspr.jsn
 File: qcom/x1e80100/LENOVO/21N1/cdsp_dtbs.elf
-RawFile: qcom/x1e80100/LENOVO/21N1/adsps.jsn
 File: qcom/x1e80100/LENOVO/21N1/qccdsp8380.mbn
 Version: CDSP.HT.2.9.c1-00078-HAMOA-1
-RawFile: qcom/x1e80100/LENOVO/21N1/cdspr.jsn
-RawFile: qcom/x1e80100/LENOVO/21N1/battmgr.jsn
 
 # Lenovo Yoga Slim 7x
 File: qcom/x1e80100/LENOVO/83ED/adsp_dtbs.elf
-RawFile: qcom/x1e80100/LENOVO/83ED/adspr.jsn
-RawFile: qcom/x1e80100/LENOVO/83ED/adsps.jsn
-RawFile: qcom/x1e80100/LENOVO/83ED/adspua.jsn
-RawFile: qcom/x1e80100/LENOVO/83ED/battmgr.jsn
-RawFile: qcom/x1e80100/LENOVO/83ED/cdspr.jsn
 File: qcom/x1e80100/LENOVO/83ED/qcadsp8380.mbn
 Version: ADSP.HT.5.9.c1-00059-HAMOA-1
 File: qcom/x1e80100/LENOVO/83ED/qcav1e8380.mbn
@@ -7601,158 +7210,124 @@ https://github.com/andersson/pil-squasher
 File: qcom/glymur/adsp.mbn
 File: qcom/glymur/adsp_dtb.mbn
 Version: LPAIDSP.HT.1.6.2-00064-GLYMUR-1
-RawFile: qcom/glymur/adspr.jsn
-RawFile: qcom/glymur/adsps.jsn
-RawFile: qcom/glymur/adspua.jsn
 File: qcom/glymur/cdsp.mbn
 File: qcom/glymur/cdsp_dtb.mbn
 Version: CDSP.HT.3.3-00315-GLYMUR-1
-RawFile: qcom/glymur/cdspr.jsn
 File: qcom/glymur/soccp.mbn
 File: qcom/glymur/soccp_dtb.mbn
 Version: SOCCP.FW.2.1-00263-GLYMUR_SOCCP_PACK-1
-RawFile: qcom/glymur/soccpr.jsn
 
 # qcom/hawi
 File: qcom/hawi/adsp.mbn
 File: qcom/hawi/adsp_dtb.mbn
-Version: LPAIDSP.HT.1.6-00701.4-HAWI-3
-RawFile: qcom/hawi/adspr.jsn
-RawFile: qcom/hawi/adsps.jsn
-RawFile: qcom/hawi/adspua.jsn
-RawFile: qcom/hawi/adspuo.jsn
+Version: LPAIDSP.HT.1.6-00962.8-HAWI-1
 File: qcom/hawi/cdsp.mbn
 File: qcom/hawi/cdsp_dtb.mbn
-Version: CDSP.HT.3.6-00501.6-HAWI-1
-RawFile: qcom/hawi/cdspr.jsn
+Version: CDSP.HT.3.6-00670.2-HAWI-1
 
 # qcom/kaanapali
 File: qcom/kaanapali/adsp.mbn
 File: qcom/kaanapali/adsp_dtb.mbn
 Version: LPAIDSP.HT.1.6.1-00035-KAANAPALI-1
-RawFile: qcom/kaanapali/adspr.jsn
-RawFile: qcom/kaanapali/adsps.jsn
-RawFile: qcom/kaanapali/adspua.jsn
-RawFile: qcom/kaanapali/adspuo.jsn
 File: qcom/kaanapali/cdsp.mbn
 File: qcom/kaanapali/cdsp_dtb.mbn
 Version: CDSP.HT.3.2.c1-00001-KAANAPALI-3
-RawFile: qcom/kaanapali/cdspr.jsn
 File: qcom/kaanapali/soccp.mbn
 File: qcom/kaanapali/soccp_dtb.mbn
 Version: SOCCP.FW.2.1-00204-KAANAPALI_SOCCP_PACK-1
-RawFile: qcom/kaanapali/soccpr.jsn
+
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 # qcom/maili
 File: qcom/maili/adsp.mbn
 File: qcom/maili/adsp_dtb.mbn
-Version: LPAIDSP.HT.1.6-00701.4-HAWI-3
-RawFile: qcom/maili/adspr.jsn
-RawFile: qcom/maili/adsps.jsn
-RawFile: qcom/maili/adspua.jsn
-RawFile: qcom/maili/adspuo.jsn
+Version: LPAIDSP.HT.1.6-00962.8-HAWI-1
+
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 # qcom/qcs8300
 Link: qcom/qcs8300/adsp.mbn -> ../sa8775p/adsp.mbn
-Link: qcom/qcs8300/adspr.jsn -> ../sa8775p/adspr.jsn
-Link: qcom/qcs8300/adspua.jsn -> ../sa8775p/adspua.jsn
 File: qcom/qcs8300/cdsp0.mbn
 Version: DSP.AT.1.0.1-00204-LEMANS-1
-RawFile: qcom/qcs8300/cdspr.jsn
 Link: qcom/qcs8300/gpdsp0.mbn -> ../sa8775p/gpdsp0.mbn
-Link: qcom/qcs8300/gpdspr.jsn -> ../sa8775p/gpdspr.jsn
 
 # qcom/sa8775p
 File: qcom/sa8775p/adsp.mbn
 Version: DSP.AT.1.0.1-00205-LEMANS-1
-RawFile: qcom/sa8775p/adspr.jsn
-RawFile: qcom/sa8775p/adspua.jsn
 File: qcom/sa8775p/cdsp0.mbn
 Version: DSP.AT.1.0.1-00204-LEMANS-1
 File: qcom/sa8775p/cdsp1.mbn
 Version: DSP.AT.1.0.1-00204-LEMANS-1
-RawFile: qcom/sa8775p/cdspr.jsn
-RawFile: qcom/sa8775p/cdsp1r.jsn
 File: qcom/sa8775p/gpdsp0.mbn
 Version: DSP.AT.1.0.1-00204-LEMANS-1
 File: qcom/sa8775p/gpdsp1.mbn
 Version: DSP.AT.1.0.1-00204-LEMANS-1
-RawFile: qcom/sa8775p/gpdsp1r.jsn
-RawFile: qcom/sa8775p/gpdspr.jsn
 
 # qcom/nord
 File: qcom/nord/adsp.mbn
 File: qcom/nord/adsp1.mbn
+File: qcom/nord/adsp2.mbn
 File: qcom/nord/adsp_dtb.mbn
 File: qcom/nord/adsp1_dtb.mbn
+File: qcom/nord/adsp2_dtb.mbn
 Version: HPASS.AT.1.0.1-00032-NORD-1
-RawFile: qcom/nord/adspr.jsn
-RawFile: qcom/nord/adspua.jsn
-RawFile: qcom/nord/adsp1r.jsn
 File: qcom/nord/cdsp.mbn
 File: qcom/nord/cdsp_dtb.mbn
 Version: NSP.AT.1.0-00579-NORD-1
-RawFile: qcom/nord/cdspr.jsn
 File: qcom/nord/soccp.mbn
 Version: SOCCP.FW.2.2-00009.4-NORD_SOCCP_PACK-1
-RawFile: qcom/nord/soccpr.jsn
+
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 # qcom/sm8750
 File: qcom/sm8750/adsp.mbn
 File: qcom/sm8750/adsp_dtb.mbn
 Version: LPAIDSP.HT.1.2.c2-00080-PAKALA-1
-RawFile: qcom/sm8750/adspr.jsn
-RawFile: qcom/sm8750/adsps.jsn
-RawFile: qcom/sm8750/adspua.jsn
-RawFile: qcom/sm8750/adspuo.jsn
 File: qcom/sm8750/cdsp.mbn
 File: qcom/sm8750/cdsp_dtb.mbn
 Version: CDSP.HT.3.1-00889-PAKALA-1
-RawFile: qcom/sm8750/cdspr.jsn
+
+Licence: Redistributable. See LICENSE.qcom-2 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-2
 
 # qcom/eliza
 File: qcom/eliza/cdsp.mbn
 File: qcom/eliza/cdsp_dtb.mbn
 Version: CDSP.HT.3.1-00893-PAKALA-1
-RawFile: qcom/eliza/cdspr.jsn
 File: qcom/eliza/adsp.mbn
 File: qcom/eliza/adsp_dtb.mbn
 Version: LPAIDSP.HT.1.2.c2-00080-PAKALA-1
-RawFile: qcom/eliza/adspr.jsn
-RawFile: qcom/eliza/adsps.jsn
-RawFile: qcom/eliza/adspua.jsn
 
 # qcom/x1e80100
 File: qcom/x1e80100/adsp.mbn
 File: qcom/x1e80100/adsp_dtb.mbn
 Version: ADSP.HT.5.9-00839-HAMOA-1
-RawFile: qcom/x1e80100/adspr.jsn
-RawFile: qcom/x1e80100/adsps.jsn
-RawFile: qcom/x1e80100/adspua.jsn
-RawFile: qcom/x1e80100/battmgr.jsn
+Link: qcom/x1e80100/Thundercomm/DEVKIT/qcadsp8380.mbn -> ../../adsp.mbn
+Link: qcom/x1e80100/Thundercomm/DEVKIT/adsp_dtbs.elf -> ../../adsp_dtb.mbn
+File: qcom/x1e80100/cdsp.mbn
+File: qcom/x1e80100/cdsp_dtb.mbn
+Version: CDSP.HT.2.9.c1-00094-HAMOA-1
+Link: qcom/x1e80100/Thundercomm/DEVKIT/qccdsp8380.mbn -> ../../cdsp.mbn
+Link: qcom/x1e80100/Thundercomm/DEVKIT/cdsp_dtbs.elf -> ../../cdsp_dtb.mbn
 
 # qcom/shikra
 File: qcom/shikra/cdsp.mbn
 Version: CDSP.VT.2.4.3-00131-SHIKRA-2
-RawFile: qcom/shikra/cdspr.jsn
 File: qcom/shikra/lpaicp.mbn
 File: qcom/shikra/lpaicp_dtb.mbn
-Version: LPAICP.FW.1.2-00173.1-SHIKRA_LPAICP_PACK-1s
-RawFile: qcom/shikra/lpaicpr.jsn
+Version: LPAICP.FW.1.2-00186.1-SHIKRA_LPAICP_TEST-1
 File: qcom/shikra/cqs/qdsp6sw.mbn
-Version: MPSS.JO.4.0-00273-SHIKRA_LWG_PACK-1
+Version: MPSS.JO.4.0-00281-SHIKRA_LWG_PACK-1
 
-Licence: Redistributable. See LICENSE.qcom-2 and NOTICE.qcom for details
-SPDX-License-Identifier: LicenseRef-LICENSE.qcom-2
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
 
 # Dell XPS13
 File: qcom/x1e80100/dell/xps13-9345/adsp_dtbs.elf
-RawFile: qcom/x1e80100/dell/xps13-9345/adspr.jsn
-RawFile: qcom/x1e80100/dell/xps13-9345/adsps.jsn
-RawFile: qcom/x1e80100/dell/xps13-9345/adspua.jsn
-RawFile: qcom/x1e80100/dell/xps13-9345/battmgr.jsn
 File: qcom/x1e80100/dell/xps13-9345/cdsp_dtbs.elf
-RawFile: qcom/x1e80100/dell/xps13-9345/cdspr.jsn
 File: qcom/x1e80100/dell/xps13-9345/qcadsp8380.mbn
 Version: ADSP.HT.5.9-00810-HAMOA-1
 File: qcom/x1e80100/dell/xps13-9345/qccdsp8380.mbn
@@ -7769,7 +7344,6 @@ File: qcom/sdm845/mba.mbn
 Link: qcom/sdm845/SHIFT/axolotl/mba.mbn -> ../../mba.mbn
 File: qcom/sdm845/modem_nm.mbn
 Version: MPSS.AT.4.0.c2-01365-SDM845_GEN_PACK-1
-RawFile: qcom/sdm845/modemuw.jsn
 Link: qcom/sdm845/modem.mbn -> modem_nm.mbn
 
 Licence: Redistributable. See LICENSE.qcom and NOTICE.qcom for details
@@ -7786,52 +7360,15 @@ https://github.com/andersson/pil-squasher
 
 Driver: mlxsw_spectrum - Mellanox Spectrum switch
 
-File: mellanox/mlxsw_spectrum-13.1420.122.mfa2
-File: mellanox/mlxsw_spectrum-13.1530.152.mfa2
-File: mellanox/mlxsw_spectrum-13.1620.192.mfa2
-File: mellanox/mlxsw_spectrum-13.1702.6.mfa2
-File: mellanox/mlxsw_spectrum-13.1703.4.mfa2
-File: mellanox/mlxsw_spectrum-13.1910.622.mfa2
-File: mellanox/mlxsw_spectrum-13.2000.1122.mfa2
-File: mellanox/mlxsw_spectrum-13.2000.1886.mfa2
-File: mellanox/mlxsw_spectrum-13.2000.2308.mfa2
-File: mellanox/mlxsw_spectrum2-29.2000.2308.mfa2
-File: mellanox/mlxsw_spectrum-13.2000.2714.mfa2
-File: mellanox/mlxsw_spectrum2-29.2000.2714.mfa2
-File: mellanox/mlxsw_spectrum-13.2007.1168.mfa2
-File: mellanox/mlxsw_spectrum2-29.2007.1168.mfa2
-File: mellanox/mlxsw_spectrum3-30.2007.1168.mfa2
-File: mellanox/mlxsw_spectrum-13.2008.1036.mfa2
-File: mellanox/mlxsw_spectrum2-29.2008.1036.mfa2
-File: mellanox/mlxsw_spectrum3-30.2008.1036.mfa2
 File: mellanox/mlxsw_spectrum-13.2008.1310.mfa2
 File: mellanox/mlxsw_spectrum2-29.2008.1310.mfa2
 File: mellanox/mlxsw_spectrum3-30.2008.1310.mfa2
-File: mellanox/mlxsw_spectrum-13.2008.1312.mfa2
-File: mellanox/mlxsw_spectrum2-29.2008.1312.mfa2
-File: mellanox/mlxsw_spectrum3-30.2008.1312.mfa2
-File: mellanox/mlxsw_spectrum-13.2008.2018.mfa2
-File: mellanox/mlxsw_spectrum2-29.2008.2018.mfa2
-File: mellanox/mlxsw_spectrum3-30.2008.2018.mfa2
-File: mellanox/mlxsw_spectrum-13.2008.2304.mfa2
-File: mellanox/mlxsw_spectrum2-29.2008.2304.mfa2
-File: mellanox/mlxsw_spectrum3-30.2008.2304.mfa2
 File: mellanox/mlxsw_spectrum-13.2008.2406.mfa2
 File: mellanox/mlxsw_spectrum2-29.2008.2406.mfa2
 File: mellanox/mlxsw_spectrum3-30.2008.2406.mfa2
-File: mellanox/mlxsw_spectrum-13.2008.2438.mfa2
-File: mellanox/mlxsw_spectrum2-29.2008.2438.mfa2
-File: mellanox/mlxsw_spectrum3-30.2008.2438.mfa2
-File: mellanox/mlxsw_spectrum-13.2008.2946.mfa2
-File: mellanox/mlxsw_spectrum2-29.2008.2946.mfa2
-File: mellanox/mlxsw_spectrum3-30.2008.2946.mfa2
-File: mellanox/mlxsw_spectrum-13.2008.3326.mfa2
-File: mellanox/mlxsw_spectrum2-29.2008.3326.mfa2
-File: mellanox/mlxsw_spectrum3-30.2008.3326.mfa2
 File: mellanox/mlxsw_spectrum-13.2010.1006.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.1006.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.1006.mfa2
-File: mellanox/lc_ini_bundle_2010_1006.bin
 File: mellanox/mlxsw_spectrum-13.2010.1232.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.1232.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.1232.mfa2
@@ -7841,15 +7378,12 @@ File: mellanox/mlxsw_spectrum3-30.2010.1406.mfa2
 File: mellanox/mlxsw_spectrum-13.2010.1502.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.1502.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.1502.mfa2
-File: mellanox/lc_ini_bundle_2010_1502.bin
 File: mellanox/mlxsw_spectrum-13.2010.3020.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.3020.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.3020.mfa2
-File: mellanox/lc_ini_bundle_2010_3020.bin
 File: mellanox/mlxsw_spectrum-13.2010.3146.mfa2
 File: mellanox/mlxsw_spectrum2-29.2010.3146.mfa2
 File: mellanox/mlxsw_spectrum3-30.2010.3146.mfa2
-File: mellanox/lc_ini_bundle_2010_3146.bin
 File: mellanox/mlxsw_spectrum-13.2012.1012.mfa2
 File: mellanox/mlxsw_spectrum2-29.2012.1012.mfa2
 File: mellanox/mlxsw_spectrum3-30.2012.1012.mfa2
@@ -7862,6 +7396,10 @@ File: mellanox/mlxsw_spectrum-13.2016.3900.mfa2
 File: mellanox/mlxsw_spectrum2-29.2016.3900.mfa2
 File: mellanox/mlxsw_spectrum3-30.2016.3900.mfa2
 File: mellanox/mlxsw_spectrum4-34.2016.3900.mfa2
+File: mellanox/lc_ini_bundle_2010_1006.bin
+Link: mellanox/lc_ini_bundle_2010_1502.bin -> lc_ini_bundle_2010_1006.bin
+Link: mellanox/lc_ini_bundle_2010_3020.bin -> lc_ini_bundle_2010_1006.bin
+Link: mellanox/lc_ini_bundle_2010_3146.bin -> lc_ini_bundle_2010_1006.bin
 
 Licence: Redistributable. See LICENSE.mellanox for details.
 SPDX-License-Identifier: LicenseRef-LICENSE.mellanox
@@ -7900,8 +7438,8 @@ File: dpaa2/mc/mc_10.28.1_ls1088a.itb
 File: dpaa2/mc/mc_10.28.1_ls2088a.itb
 File: dpaa2/mc/mc_10.28.1_lx2160a.itb
 
-Licence: Redistributable. See LICENSE.nxp_mc_firmware for details
-SPDX-License-Identifier: LicenseRef-LICENSE.nxp_mc_firmware
+Licence: Redistributable. See LICENSE.nxp-mc-firmware for details
+SPDX-License-Identifier: LicenseRef-LICENSE.nxp-mc-firmware
 
 --------------------------------------------------------------------------
 
@@ -7933,15 +7471,24 @@ File: meson/vdec/gxm_h264.bin
 File: meson/vdec/sm1_hevc_mmu.bin
 File: meson/vdec/sm1_vp9_mmu.bin
 
-Licence: Redistributable. See LICENSE.amlogic_vdec for details.
-SPDX-License-Identifier: LicenseRef-LICENSE.amlogic_vdec
+Licence: Redistributable. See LICENSE.amlogic-vdec for details.
+SPDX-License-Identifier: LicenseRef-LICENSE.amlogic-vdec
+
+--------------------------------------------------------------------------
+
+Driver: aml-vdec-drv - Amlogic stateless video decoder
+
+File: amlogic/s4/video_ucode.bin
+
+Licence: Redistributable. See LICENSE.amlogic-vdec for details.
+SPDX-License-Identifier: LicenseRef-LICENSE.amlogic-vdec
 
 --------------------------------------------------------------------------
 
 Driver: ice - Intel(R) Ethernet Connection E800 Series
 
-File: intel/ice/ddp/ice-1.3.43.0.pkg
-Link: intel/ice/ddp/ice.pkg -> ice-1.3.43.0.pkg
+File: intel/ice/ddp/ice-1.3.59.0.pkg
+Link: intel/ice/ddp/ice.pkg -> ice-1.3.59.0.pkg
 File: intel/ice/ddp-lag/ice_lag-1.3.2.0.pkg
 
 License: Redistributable. See LICENSE.ice for details
@@ -7950,8 +7497,8 @@ SPDX-License-Identifier: LicenseRef-LICENSE.ice
 File: intel/ice/ddp-comms/ice_comms-1.3.55.0.pkg
 File: intel/ice/ddp-wireless_edge/ice_wireless_edge-1.3.23.0.pkg
 
-License: Redistributable. See LICENSE.ice_enhanced for details
-SPDX-License-Identifier: LicenseRef-LICENSE.ice_enhanced
+License: Redistributable. See LICENSE.ice-enhanced for details
+SPDX-License-Identifier: LicenseRef-LICENSE.ice-enhanced
 
 --------------------------------------------------------------------------
 
@@ -8084,8 +7631,8 @@ Version: 1.8.8
 File: amphion/vpu/vpu_fw_imx8_enc.bin
 Version: 1.3.4
 
-Licence: Redistributable. See LICENSE.amphion_vpu for details
-SPDX-License-Identifier: LicenseRef-LICENSE.amphion_vpu
+Licence: Redistributable. See LICENSE.amphion-vpu for details
+SPDX-License-Identifier: LicenseRef-LICENSE.amphion-vpu
 
 --------------------------------------------------------------------------
 
@@ -8426,6 +7973,9 @@ Link: cirrus/cs35l41-dsp1-spk-prot-17aa22f3-r0.bincfg -> cs35l41/bincfgs/cs35l41
 Link: cirrus/cs35l41-dsp1-spk-prot-17aa386f.wmfw -> cs35l41/v6.61.1/halo_cspl_RAM_revB2_29.63.1.wmfw
 File: cirrus/cs35l41-dsp1-spk-prot-17aa386f-l0.bin
 File: cirrus/cs35l41-dsp1-spk-prot-17aa386f-r0.bin
+Link: cirrus/cs35l41-dsp1-spk-prot-17aa3874.wmfw -> cs35l41/v6.61.1/halo_cspl_RAM_revB2_29.63.1.wmfw
+File: cirrus/cs35l41-dsp1-spk-prot-17aa3874-l0.bin
+File: cirrus/cs35l41-dsp1-spk-prot-17aa3874-r0.bin
 Link: cirrus/cs35l41-dsp1-spk-prot-17aa3877.wmfw -> cs35l41/v6.61.1/halo_cspl_RAM_revB2_29.63.1.wmfw
 Link: cirrus/cs35l41-dsp1-spk-prot-17aa3878.wmfw -> cs35l41/v6.61.1/halo_cspl_RAM_revB2_29.63.1.wmfw
 File: cirrus/cs35l41-dsp1-spk-prot-17aa3877-l0.bin
@@ -9154,6 +8704,7 @@ File: cirrus/cs35l56/CS35L56_Rev4.7.17.wmfw
 File: cirrus/cs35l63/CS35L63_Rev2.5.4.wmfw
 File: cirrus/cs35l63/CS35L63_Rev2.5.7.wmfw
 File: cirrus/cs35l63/CS35L63_Rev2.5.11.wmfw
+File: cirrus/cs35l63/CS35L63_Rev2.6.2.wmfw
 File: cirrus/cs35l63/CS35L63_Rev2.6.6.wmfw
 Link: cirrus/cs35l56-b0-dsp1-misc-10280c62-spkid0.wmfw -> cs35l56/CS35L56_Rev3.11.11.wmfw
 File: cirrus/cs35l56-b0-dsp1-misc-10280c62-spkid0-amp1.bin
@@ -9988,6 +9539,33 @@ Link: cirrus/cs35l63-a1-dsp1-misc-10280f13-spkid2-04-l1u3.bin -> cs35l63-a1-dsp1
 Link: cirrus/cs35l63-a1-dsp1-misc-10280f13-spkid3.wmfw -> cs35l63/CS35L63_Rev2.5.7.wmfw
 Link: cirrus/cs35l63-a1-dsp1-misc-10280f13-spkid3-04-l1u1.bin -> cs35l63-a1-dsp1-misc-10280e23-spkid3-04-l1u1.bin
 Link: cirrus/cs35l63-a1-dsp1-misc-10280f13-spkid3-04-l1u3.bin -> cs35l63-a1-dsp1-misc-10280e23-spkid3-04-l1u3.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid0.wmfw -> cs35l63/CS35L63_Rev2.6.6.wmfw
+File: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid0-02-l3u1.bin
+File: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid0-02-l3u3.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid1.wmfw -> cs35l63/CS35L63_Rev2.6.6.wmfw
+File: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid1-02-l3u1.bin
+File: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid1-02-l3u3.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid2.wmfw -> cs35l63/CS35L63_Rev2.6.6.wmfw
+File: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid2-02-l3u1.bin
+File: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid2-02-l3u3.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid3.wmfw -> cs35l63/CS35L63_Rev2.6.6.wmfw
+File: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid3-02-l3u1.bin
+File: cirrus/cs35l63-a1-dsp1-misc-10280f16-spkid3-02-l3u3.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f17-spkid1.wmfw -> cs35l63/CS35L63_Rev2.6.6.wmfw
+File: cirrus/cs35l63-a1-dsp1-misc-10280f17-spkid1-06-l3u1.bin
+File: cirrus/cs35l63-a1-dsp1-misc-10280f17-spkid1-06-l3u3.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f17-spkid2.wmfw -> cs35l63/CS35L63_Rev2.6.6.wmfw
+File: cirrus/cs35l63-a1-dsp1-misc-10280f17-spkid2-06-l3u1.bin
+File: cirrus/cs35l63-a1-dsp1-misc-10280f17-spkid2-06-l3u3.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f17-spkid3.wmfw -> cs35l63/CS35L63_Rev2.6.6.wmfw
+File: cirrus/cs35l63-a1-dsp1-misc-10280f17-spkid3-06-l3u1.bin
+File: cirrus/cs35l63-a1-dsp1-misc-10280f17-spkid3-06-l3u3.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f24-spkid0.wmfw -> cs35l63/CS35L63_Rev2.6.2.wmfw
+File: cirrus/cs35l63-a1-dsp1-misc-10280f24-spkid0-l1u1.bin
+File: cirrus/cs35l63-a1-dsp1-misc-10280f24-spkid0-l1u3.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f24-spkid1.wmfw -> cs35l63/CS35L63_Rev2.6.2.wmfw
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f24-spkid1-l1u1.bin -> cs35l63-a1-dsp1-misc-10280f24-spkid0-l1u1.bin
+Link: cirrus/cs35l63-a1-dsp1-misc-10280f24-spkid1-l1u3.bin -> cs35l63-a1-dsp1-misc-10280f24-spkid0-l1u3.bin
 Link: cirrus/cs35l56-b0-dsp1-misc-103c8c52.wmfw -> cs35l56/CS35L56_Rev3.11.18.wmfw
 File: cirrus/cs35l56-b0-dsp1-misc-103c8c52-amp1.bin
 File: cirrus/cs35l56-b0-dsp1-misc-103c8c52-amp2.bin
@@ -10722,6 +10300,25 @@ Link: sdca/1fa/1028/f08/3.bin -> ../../cs42l45_primer3.bin
 Link: sdca/1fa/1028/f08/4.bin -> ../../cs42l45_primer4.bin
 Link: sdca/1fa/1028/f08/42450005.bin -> ../cs42l45_v20261030.bin
 
+File: sdca/1fa/1028/cs42l45_v20261216.bin
+Link: sdca/1fa/1028/f16/1.bin -> ../../cs42l45_primer1.bin
+Link: sdca/1fa/1028/f16/2.bin -> ../../cs42l45_primer2.bin
+Link: sdca/1fa/1028/f16/3.bin -> ../../cs42l45_primer3.bin
+Link: sdca/1fa/1028/f16/4.bin -> ../../cs42l45_primer4.bin
+Link: sdca/1fa/1028/f16/42450005.bin -> ../cs42l45_v20261216.bin
+Link: sdca/1fa/1028/f17/1.bin -> ../../cs42l45_primer1.bin
+Link: sdca/1fa/1028/f17/2.bin -> ../../cs42l45_primer2.bin
+Link: sdca/1fa/1028/f17/3.bin -> ../../cs42l45_primer3.bin
+Link: sdca/1fa/1028/f17/4.bin -> ../../cs42l45_primer4.bin
+Link: sdca/1fa/1028/f17/42450005.bin -> ../cs42l45_v20261216.bin
+
+File: sdca/1fa/1028/cs42l45_v20261216_2.bin
+Link: sdca/1fa/1028/f24/1.bin -> ../../cs42l45_primer1.bin
+Link: sdca/1fa/1028/f24/2.bin -> ../../cs42l45_primer2.bin
+Link: sdca/1fa/1028/f24/3.bin -> ../../cs42l45_primer3.bin
+Link: sdca/1fa/1028/f24/4.bin -> ../../cs42l45_primer4.bin
+Link: sdca/1fa/1028/f24/42450005.bin -> ../cs42l45_v20261216_2.bin
+
 File: sdca/1fa/17aa/cs42l45_v20260522.bin
 Link: sdca/1fa/17aa/2352/1.bin -> ../../cs42l45_primer1.bin
 Link: sdca/1fa/17aa/2352/2.bin -> ../../cs42l45_primer2.bin
@@ -10880,8 +10477,8 @@ Originates from https://github.com/nxp-imx/imx-firmware/tree/lf-6.1.22_2.0.0/nxp
 
 Driver: amlogic - Amlogic SoC Firmware
 File: amlogic/aml_w155s2_bt_uart.bin
-Version: 42.23
-Info: 0x2de8
+Version: 6b.10
+Info: 0x6789
 
 File: amlogic/aml_w265s1_bt_uart.bin
 Version: 43.13
@@ -10920,6 +10517,7 @@ Link: qcom/glymur/Lenovo-ThinkPad-T14s-Gen-7-tplg.bin -> LENOVO/22A8/Lenovo-Thin
 File: qcom/hawi/HAWI-MTP-tplg.bin
 File: qcom/kaanapali/Kaanapali-MTP-tplg.bin
 File: qcom/maili/MAILI-MTP-tplg.bin
+File: qcom/molokai/Motorola-Vantage-tplg.bin
 File: qcom/nord/NORD-RIDE-tplg.bin
 File: qcom/nord/NORD-RRD-tplg.bin
 File: qcom/qcm6490/QCM6490-IDP-tplg.bin
@@ -10933,9 +10531,12 @@ File: qcom/qcs6490/QCS6490-RB3Gen2-tplg.bin
 File: qcom/qcs8300/MONACO-EVK-tplg.bin
 File: qcom/qcs8300/arduino-monza-tplg.bin
 Link: qcom/qcs9100/LEMANS-EVK-tplg.bin -> ../sa8775p/LEMANS-EVK-tplg.bin
+File: qcom/sa8775p/LEMANS-AXON-PRO-tplg.bin
 File: qcom/sa8775p/LEMANS-EVK-tplg.bin
 File: qcom/sc8280xp/LENOVO/21BX/audioreach-tplg.bin
 Link: qcom/sc8280xp/SC8280XP-LENOVO-X13S-tplg.bin -> LENOVO/21BX/audioreach-tplg.bin
+File: qcom/sc8280xp/microsoft/blackrock/SC8280XP-MICROSOFT-BLACKROCK-tplg.bin
+Link: qcom/sc8280xp/SC8280XP-MICROSOFT-BLACKROCK-tplg.bin -> microsoft/blackrock/SC8280XP-MICROSOFT-BLACKROCK-tplg.bin
 File: qcom/sc8280xp/radxa/dragon-q8b/SC8280XP-Radxa-Dragon-Q8B-tplg.bin
 File: qcom/shikra/shikra-cqs-evk-tplg.bin
 File: qcom/shikra/shikra-iqs-evk-tplg.bin
@@ -10978,13 +10579,33 @@ File: qcom/x1e80100/hp/omnibook-x14/X1E80100-HP-OMNIBOOK-X14-tplg.bin
 Link: qcom/x1e80100/X1E80100-HP-OMNIBOOK-X14-tplg.bin -> hp/omnibook-x14/X1E80100-HP-OMNIBOOK-X14-tplg.bin
 File: qcom/x1e80100/X1P42100-Microsoft-Surface-Pro-12in-tplg.bin
 
-Version: v1.0.5
-Info: DATE=16.10.2026
+Version: v1.0.6
+Info: DATE=26.11.2026
 
 Licence: Redistributable. See LICENCE.linaro for details
 SPDX-License-Identifier: BSD-3-Clause
 
 Originates from https://github.com/linux-msm/audioreach-topology.git
+
+--------------------------------------------------------------------------
+
+Driver: ti-tac5xx2 - tac5572 firmware
+
+File: ti/audio/tac5572/5572-0EB5-2-FF.bin
+File: ti/audio/tac5572/5572-0EB6-2-FF.bin
+File: ti/audio/tac5572/5572-0EB7-2-FF.bin
+File: ti/audio/tac5572/5572-0EB8-2-FF.bin
+File: ti/audio/tac5572/5572-0EB9-2-FF.bin
+File: ti/audio/tac5572/5572-0EC0-2-FF.bin
+File: ti/audio/tac5572/5572-0EC1-2-FF.bin
+File: ti/audio/tac5572/5572-0EC2-2-FF.bin
+File: ti/audio/tac5572/5572-0EC3-2-FF.bin
+File: ti/audio/tac5572/5572-0EC4-2-FF.bin
+File: ti/audio/tac5572/5572-0EC8-2-FF.bin
+
+Licence: Redistributable. LICENCE.ti-tspa for details. Marked:
+SPDX-License-Identifier: LicenseRef-LICENCE.ti-tspa
+	 Copyright (C) 2026 Texas Instruments
 
 --------------------------------------------------------------------------
 
@@ -11679,9 +11300,13 @@ File: arm/mali/arch13.8/mali_csffw.bin
 Version: arch13.8
 File: arm/mali/arch14.8/mali_csffw.bin
 Version: arch14.8
+File: arm/mali/arch15.8/mali_csffw.bin
+Version: arch15.8
+File: arm/mali/arch15.14/mali_csffw.bin
+Version: arch15.14
 
-License: Redistributable. See LICENCE.mali_csffw for details
-SPDX-License-Identifier: LicenseRef-LICENCE.mali_csffw
+License: Redistributable. See LICENCE.mali-csffw-vpu for details
+SPDX-License-Identifier: LicenseRef-LICENCE.mali-csffw-vpu
 
 --------------------------------------------------------------------------
 Driver: isp - Image Signal Processor (ISP) device
@@ -11747,6 +11372,11 @@ Link: intel/ish/ish_lnlm_53c4ffad_ebb27e41.bin -> ../../LENOVO/ish/ish_lnlm_leno
 Info: product_family - "ThinkPad X1 Carbon Gen 13"
 Version: 5.8.4.7720
 
+File: LENOVO/ish/ish_ptl_t14s-2-in-1_gen2_5.8.1.7782.bin
+Link: intel/ish/ish_ptl_53c4ffad_dedf6f76.bin -> ../../LENOVO/ish/ish_ptl_t14s-2-in-1_gen2_5.8.1.7782.bin
+Info: product_family - "ThinkPad T14s 2-in-1 Gen 2"
+Version: 5.8.1.7782
+
 License: Redistributable. See LICENCE.lenovo for details
 SPDX-License-Identifier: LicenseRef-LICENCE.lenovo
 
@@ -11754,10 +11384,9 @@ File: HP/ish/ish_lnlm_12128606_f9751b71.bin
 Link: intel/ish/ish_lnlm_12128606_f9751b71.bin -> ../../HP/ish/ish_lnlm_12128606_f9751b71.bin
 Version: 5.8.200.7720_1029
 
-File: HP/ish/ish_ptl_12128606_581.7779.0.bin
-Link: intel/ish/ish_ptl_12128606_93ec38f0.bin -> ../../HP/ish/ish_ptl_12128606_581.7779.0.bin
-Info: product_name - "HP ZBook 8 G2i 14 inch Mobile Workstation PC"
-Version: 5.8.1.7779
+File: HP/ish/ish_ptl_12128606.bin
+Link: intel/ish/ish_ptl_12128606.bin -> ../../HP/ish/ish_ptl_12128606.bin
+Version: 5.8.410.7783_0507
 
 License: Redistributable. See LICENCE.HP for details
 SPDX-License-Identifier: LicenseRef-LICENCE.HP
@@ -11767,10 +11396,12 @@ Link: intel/ish/ish_lnlm_39ceeaf8.bin -> ../../dell/ish/ish_lnlm_39ceeaf8_58.772
 
 File: dell/ish/ish_ptl_39ceeaf8_581.7779.0.bin
 File: dell/ish/ish_ptl_39ceeaf8_581.7783.0.bin
-Link: intel/ish/ish_ptl_39ceeaf8.bin -> ../../dell/ish/ish_ptl_39ceeaf8_581.7783.0.bin
+File: dell/ish/ish_ptl_39ceeaf8_581.7787.0.bin
+Link: intel/ish/ish_ptl_39ceeaf8.bin -> ../../dell/ish/ish_ptl_39ceeaf8_581.7787.0.bin
 
 File: dell/ish/ish_nvlh_39ceeaf8_582.7822.0.bin
-Link: intel/ish/ish_nvlh_39ceeaf8.bin -> ../../dell/ish/ish_nvlh_39ceeaf8_582.7822.0.bin
+File: dell/ish/ish_nvlh_39ceeaf8_582.7827.1.bin
+Link: intel/ish/ish_nvlh_39ceeaf8.bin -> ../../dell/ish/ish_nvlh_39ceeaf8_582.7827.1.bin
 
 License: Redistributable. See LICENSE.dell for details
 SPDX-License-Identifier: LicenseRef-LICENSE.dell
@@ -11829,8 +11460,8 @@ Link: intel/vpu/vpu_50xx_v0.0.bin -> vpu_50xx_v1.bin
 File: intel/vpu/vpu_60xx_v1.bin
 Version: Oct 28 2026*NPU60xx**743046b1a1bd1fb278261547c4b4458172fc3bd0
 
-License: Redistributable. See LICENSE.intel_vpu for details
-SPDX-License-Identifier: LicenseRef-LICENSE.intel_vpu
+License: Redistributable. See LICENSE.intel-vpu for details
+SPDX-License-Identifier: LicenseRef-LICENSE.intel-vpu
 
 --------------------------------------------------------------------------
 
@@ -11848,15 +11479,16 @@ Driver: qcom-geni-se - Qualcomm QUPv3 firmware image file
 File: qcom/eliza/qupv3fw.elf
 File: qcom/sa8775p/qupv3fw.elf
 File: qcom/nord/qupv3fw.elf
-File: qcom/qcm6490/qupv3fw.elf
 File: qcom/qcs615/qupv3fw.elf
-Link: qcom/qcs6490/qupv3fw.elf -> ../qcm6490/qupv3fw.elf
 File: qcom/qcs8300/qupv3fw.elf
 File: qcom/x1e80100/qupv3fw.elf
 File: qcom/shikra/qupv3fw.elf
+File: qcom/qcm6490/qupv3fw.elf
+Link: qcom/qcs6490/qupv3fw.elf -> ../qcm6490/qupv3fw.elf
 
-License: Redistributable. See LICENSE.qcom and NOTICE.qcom for details
-SPDX-License-Identifier: LicenseRef-LICENSE.qcom
+License: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
+
 ---------------------------------------------------------------------------
 
 Driver: sdx61 - Qualcomm SDX61 firmware image file for Foxconn vendor
@@ -11879,8 +11511,8 @@ Driver: pcie-rcar-gen4 - Renesas R-Car Gen4 PCIe controller
 
 File: rcar_gen4_pcie.bin
 
-Licence: Redistributable. See LICENCE.r8a779g_pcie_phy for details.
-SPDX-License-Identifier: LicenseRef-LICENCE.r8a779g_pcie_phy
+Licence: Redistributable. See LICENCE.r8a779g-pcie-phy for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.r8a779g-pcie-phy
 --------------------------------------------------------------------------
 
 Driver: PCM6240 - Texas Instruments PCM6240 Family Audio ADC/DAC Device
@@ -11952,3 +11584,29 @@ File: aic/aic8800d80n/fmacfw_patch_tbl_8800d80n_u02c.bin
 
 Licence: Redistributable. See LICENSE.aic for details.
 SPDX-License-Identifier: LicenseRef-LICENSE.aic
+
+--------------------------------------------------------------------------
+
+Driver: qcusb4 - Qualcomm USB4 Router firmware
+
+File: qcom/glymur/usb4.bin
+Version: 2.2.80
+File: qcom/glymur/usb4_v2.bin
+Version: 3.2.80
+File: qcom/x1e80100/usb4.bin
+Version: 2.2.71
+
+Licence: Redistributable. See LICENSE.qcom-3 and NOTICE.qcom-usb4 for details
+SPDX-License-Identifier: LicenseRef-LICENSE.qcom-3
+
+--------------------------------------------------------------------------
+
+Driver: mali-vpu - Arm Mali video codec accelerator
+
+File: arm/mali-vpu/V76/h264dec.fwb
+Version: 1.0.0
+
+License: Redistributable. See LICENCE.mali-csffw-vpu for details.
+SPDX-License-Identifier: LicenseRef-LICENCE.mali-csffw-vpu
+
+--------------------------------------------------------------------------
